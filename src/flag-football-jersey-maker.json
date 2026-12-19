@@ -1,0 +1,128 @@
+{
+  "slug": "flag-football-jersey-maker",
+  "title": "Flag Football Jersey Maker: Where to Design and Order",
+  "metaTitle": "Flag Football Jersey Maker: Prices and Lead Times | Wooter",
+  "metaDescription": "Flag Football Jersey Maker: where to order, what it costs and how long it takes. Prices, minimums and lead times for Wooter and 2 other companies.",
+  "keywords": "flag football jersey maker, custom team uniforms, custom team apparel",
+  "updated": "2026-12-04",
+  "summary": "Where to design and order: 3 companies compared on price, minimum order and lead time.",
+  "answer": [
+    "The flag football jersey maker to use is Wooter's builder. Pick a style, add your colors, team name and logo, and see the jersey and its price before you collect a dollar from the team. {{priceSentence}} Design is free and most products can be ordered one at a time. Delivery takes 3 to 4 weeks after you approve the design, three on average.",
+    "Custom Ink's Design Lab is the alternative for a printed jersey. Champro's builder makes a 7v7 design for a dealer to order."
+  ],
+  "cta": {
+    "label": "Open the jersey builder",
+    "href": "/apparel-builder"
+  },
+  "companies": [
+    {
+      "name": "Wooter",
+      "bestFor": "Captains and league organizers who want to make and order flag jerseys online",
+      "price": "{{priceCell}}",
+      "minimum": "One on most products",
+      "leadTime": "3 to 4 weeks, three on average. Rush in 1 to 2 weeks costs extra",
+      "offer": "You start from a style in the online builder and change the colors, logo, team name and roster with a live preview, or a Wooter designer does it for free. The price by quantity is on every product page.",
+      "limits": "About three weeks from approval to delivery."
+    },
+    {
+      "name": "Custom Ink",
+      "bestFor": "Rec leagues that want flag jerseys with names and numbers and free shipping. Its page lists flag jerseys from around $40 a piece at volume",
+      "price": "Per item, lower as quantity rises. Free standard shipping",
+      "minimum": "See the product page",
+      "leadTime": "About two weeks. Rush costs extra",
+      "offer": "Custom Ink decorates a large catalog of stock apparel, team jerseys included, with your design, names and numbers. A group order form lets each player pick a size, and product experts are available seven days a week.",
+      "limits": "Styles come from stock and partner-brand catalogs, not a pattern drawn for your team."
+    },
+    {
+      "name": "Champro",
+      "bestFor": "Teams with a dealer that want a Juice sublimated 7v7 jersey",
+      "price": "Set by the dealer",
+      "minimum": "Ask the dealer",
+      "leadTime": "Confirmed after artwork approval",
+      "offer": "Champro's Juice line is cut-and-sew, fully sublimated uniforms, and Splash is a lower-cost sublimation on finished garments. Designs are made in its Uniform Builder and orders go in through a Champro dealer account.",
+      "limits": "The design goes to a dealer to be ordered."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What to know first",
+      "paragraphs": [
+        "Flag teams form quickly. A captain signs up, recruits eight friends and needs jerseys before week one. The maker has to be fast and the order has to be simple.",
+        "Wooter's builder starts from finished styles and shows the price as you go. The roster step takes names, nicknames, numbers and sizes.",
+        "Most product pages list a minimum of one, so a nine-player team is a normal order."
+      ]
+    },
+    {
+      "heading": "How to choose",
+      "paragraphs": [
+        "Fast to a result: a finished jersey in minutes.",
+        "Price visible: a number to send to the team.",
+        "Small teams welcome: no large minimum.",
+        "Shorts to match: the uniform completed.",
+        "Checkout: order it yourself."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is the best flag football jersey maker for a team?",
+      "answer": "Wooter fits captains and league organizers who want to make and order flag jerseys online. {{priceSentence}} The other companies to compare are Custom Ink and Champro."
+    },
+    {
+      "question": "Is the maker free?",
+      "answer": "Yes. Wooter's builder and design service are free. You pay when you order."
+    },
+    {
+      "question": "Can I add nicknames?",
+      "answer": "Yes. The roster takes any name."
+    },
+    {
+      "question": "Can I make shorts too?",
+      "answer": "Yes. Wooter sells flag football shorts in the same line."
+    },
+    {
+      "question": "How many jerseys do I have to order?",
+      "answer": "One on most items. Wooter's product pages list a minimum quantity of one, and the price per piece drops as the order grows."
+    },
+    {
+      "question": "How fast will they arrive?",
+      "answer": "About three weeks once the design is approved. For a tighter date, Wooter offers a one to two week rush at extra cost."
+    }
+  ],
+  "links": [
+    {
+      "label": "Custom flag football jerseys",
+      "href": "/products/classic-flag-football-jerseys-flag-football-7v7"
+    },
+    {
+      "label": "Custom flag football uniform package",
+      "href": "/packages/flag-football-uniform"
+    },
+    {
+      "label": "Flag football jerseys and shorts",
+      "href": "/search/flag-football"
+    },
+    {
+      "label": "Everything for flag football",
+      "href": "/category/flag-football"
+    },
+    {
+      "label": "Open the jersey builder",
+      "href": "/apparel-builder"
+    },
+    {
+      "label": "Get a free design",
+      "href": "/design-request/products"
+    }
+  ],
+  "related": [],
+  "price": {
+    "label": "A flag football jersey",
+    "path": "/products/classic-flag-football-jerseys-flag-football-7v7",
+    "t1": "84.99",
+    "t10": "56.24",
+    "t51": "53.74",
+    "checked": "December 4, 2026"
+  },
+  "sources": "Wooter publishes this guide. {{priceSource}} Wooter lead times are from wooter.com on December 3, 2026. The other companies are described from their own websites, read on November 18 and 19, 2026. Prices and lead times change, so confirm with the company before you order."
+}

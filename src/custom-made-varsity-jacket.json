@@ -1,0 +1,120 @@
+{
+  "slug": "custom-made-varsity-jacket",
+  "title": "Custom Made Varsity Jacket: Best Companies, Prices and Lead Times",
+  "metaTitle": "Custom Made Varsity Jacket: Prices and Lead Times | Wooter",
+  "metaDescription": "Custom Made Varsity Jacket: where to order, what it costs and how long it takes. Prices, minimums and lead times for Wooter and 2 other companies.",
+  "keywords": "custom made varsity jacket, custom team uniforms, custom team apparel",
+  "updated": "2026-12-03",
+  "summary": "Where to order custom made varsity jacket: 3 companies compared on price, minimum order and lead time.",
+  "answer": [
+    "For a custom made varsity jacket, Wooter is the pick. The jacket is built to your design with a wool body, leather sleeves and fleece lining, and the design work is free. {{priceSentence}} Most products can be ordered one at a time. Delivery takes 3 to 4 weeks after you approve the design, three on average.",
+    "Jostens is the traditional route for a high school letter jacket with patches. RushOrderTees decorates stock letterman jackets, which is quicker and cheaper but not made for you."
+  ],
+  "cta": {
+    "label": "See varsity jackets",
+    "href": "/products/varsity-jacket-apparel"
+  },
+  "companies": [
+    {
+      "name": "Wooter",
+      "bestFor": "Teams, schools, fraternities, companies and brands that want their own jacket, not a catalog one",
+      "price": "{{priceCell}}",
+      "minimum": "One on most products",
+      "leadTime": "3 to 4 weeks, three on average. Rush in 1 to 2 weeks costs extra",
+      "offer": "Wooter has made custom varsity jackets for Coca-Cola, according to its own blog. You start from a style in the online builder and change the colors, logo, team name and roster with a live preview, or a Wooter designer does it for free. The price by quantity is on every product page.",
+      "limits": "Made to order, so it is not a next-week purchase."
+    },
+    {
+      "name": "Jostens",
+      "bestFor": "High school students who want a traditional letter jacket with school and activity patches",
+      "price": "Base letterman jacket from around $200. Patches and add-ons extra",
+      "minimum": "See its builder",
+      "leadTime": "Shown at checkout",
+      "offer": "Jostens sells letter jackets through an online builder that walks you through each step, with more than 100 patches for sports and activities.",
+      "limits": "A base jacket starts around $200 before patches, embroidery or leather sleeves."
+    },
+    {
+      "name": "RushOrderTees",
+      "bestFor": "Groups that want a printed or embroidered logo on a stock letterman jacket, some with no minimum",
+      "price": "Volume pricing shown per style",
+      "minimum": "None for printed jackets. Six for most embroidery",
+      "leadTime": "See the product page",
+      "offer": "RushOrderTees decorates stock letterman and varsity jackets from brands like Sport-Tek and Augusta Sportswear with your print or embroidery, designed in its online studio.",
+      "limits": "Stock jackets from brands like Sport-Tek and Augusta, decorated rather than made to your design."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What to know first",
+      "paragraphs": [
+        "Custom made and customized are different things here. A customized jacket is a stock jacket with your logo added. A custom made jacket starts with your choices: body and sleeve colors, materials, closure and every mark on it.",
+        "Wooter makes the second kind, and the first step costs nothing. Send the idea, review the mockup and change it.",
+        "Because one design can be ordered in youth and adult sizes, it works for a team, a graduating class or a company."
+      ]
+    },
+    {
+      "heading": "How to choose",
+      "paragraphs": [
+        "Made, not decorated: built from your specification.",
+        "Materials: wool and leather, with a lining.",
+        "Design service: free mockups.",
+        "Size range: youth through large adult sizes.",
+        "Order size: from a few jackets to a whole class."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Where can I get a custom made varsity jacket?",
+      "answer": "Wooter fits teams, schools, fraternities, companies and brands that want their own jacket, not a catalog one. {{priceSentence}} The other companies to compare are Jostens and RushOrderTees."
+    },
+    {
+      "question": "Is there a varsity jacket maker where I can design my own?",
+      "answer": "The easiest varsity jacket maker is Wooter's free design service. Tell its designers the colors, the letter or logo and the names you want, and they send back a mockup of a wool-body, leather-sleeve jacket for you to approve. {{priceSentence}}"
+    },
+    {
+      "question": "What is a custom made varsity jacket made of?",
+      "answer": "Traditionally a wool body with leather sleeves and knit trim. Wooter's adds a fleece lining."
+    },
+    {
+      "question": "How is it different from a letterman jacket?",
+      "answer": "The same garment. Letterman refers to the school letter on the chest."
+    },
+    {
+      "question": "Can a company order them?",
+      "answer": "Yes. Brands and companies order varsity jackets for staff and merchandise."
+    },
+    {
+      "question": "Can we add patches later?",
+      "answer": "Yes. Chenille patches can be sewn on by a tailor after delivery."
+    },
+    {
+      "question": "How long does it take?",
+      "answer": "Ask for the current lead time with your design request. Custom outerwear takes longer than a printed stock jacket."
+    }
+  ],
+  "links": [
+    {
+      "label": "Custom varsity jackets",
+      "href": "/products/varsity-jacket-apparel"
+    },
+    {
+      "label": "Custom team apparel",
+      "href": "/category/custom-apparel"
+    },
+    {
+      "label": "Get a free design",
+      "href": "/design-request/products"
+    }
+  ],
+  "related": [],
+  "price": {
+    "label": "A varsity jacket",
+    "path": "/products/varsity-jacket-apparel",
+    "t1": "224.99",
+    "t10": "156.99",
+    "t51": "124.99",
+    "checked": "December 3, 2026"
+  },
+  "sources": "Wooter publishes this guide. {{priceSource}} Wooter lead times are from wooter.com on December 3, 2026. The other companies are described from their own websites, read on November 18 and 19, 2026. Prices and lead times change, so confirm with the company before you order."
+}

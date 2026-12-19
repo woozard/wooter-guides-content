@@ -1,0 +1,154 @@
+{
+  "slug": "custom-practice-jerseys",
+  "title": "Custom Practice Jerseys: Best Companies, Prices and Lead Times",
+  "metaTitle": "Custom Practice Jerseys: Prices and Lead Times | Wooter",
+  "metaDescription": "Custom Practice Jerseys: where to order, what it costs and how long it takes. Prices, minimums and lead times for Wooter and 4 other companies.",
+  "keywords": "custom practice jerseys, custom team uniforms, custom team apparel",
+  "updated": "2026-12-03",
+  "summary": "Where to order custom practice jerseys: 5 companies compared on price, minimum order and lead time.",
+  "answer": [
+    "Wooter is the best source of custom practice jerseys. It makes reversible practice jerseys for basketball and lacrosse, mesh practice jerseys for football and reversible jerseys for soccer and volleyball, all in your colors with numbers. {{priceSentenceExample}} Design is free and most products can be ordered one at a time. Delivery takes 3 to 4 weeks after you approve the design, three on average.",
+    "Custom Ink prints stock practice tops quickly. Champro and Nike Team supply practice gear through dealers. Boombah builds reversible sets online."
+  ],
+  "cta": {
+    "label": "See practice jerseys",
+    "href": "/search"
+  },
+  "companies": [
+    {
+      "name": "Wooter",
+      "bestFor": "Coaches in any sport who want numbered practice gear that lasts and splits a squad in two",
+      "price": "{{priceCell}}",
+      "minimum": "One on most products",
+      "leadTime": "3 to 4 weeks, three on average. Rush in 1 to 2 weeks costs extra",
+      "offer": "You start from a style in the online builder and change the colors, logo, team name and roster with a live preview, or a Wooter designer does it for free. The price by quantity is on every product page.",
+      "limits": "About three weeks. Buy stock if practice starts Monday."
+    },
+    {
+      "name": "Custom Ink",
+      "bestFor": "Small groups that want names and numbers printed on a stock jersey in about two weeks",
+      "price": "Per item, lower as quantity rises. Free standard shipping",
+      "minimum": "See the product page",
+      "leadTime": "About two weeks. Rush costs extra",
+      "offer": "Custom Ink decorates a large catalog of stock apparel, team jerseys included, with your design, names and numbers. A group order form lets each player pick a size, and product experts are available seven days a week.",
+      "limits": "Mostly stock garments with your print added, not a jersey built from your pattern."
+    },
+    {
+      "name": "Champro",
+      "bestFor": "Programs that order through a local team dealer and want cut-and-sew sublimation",
+      "price": "Set by the dealer",
+      "minimum": "Ask the dealer",
+      "leadTime": "Confirmed after artwork approval",
+      "offer": "Champro's Juice line is cut-and-sew, fully sublimated uniforms, and Splash is a lower-cost sublimation on finished garments. Designs are made in its Uniform Builder and orders go in through a Champro dealer account.",
+      "limits": "Orders go through a dealer account. There is no public checkout."
+    },
+    {
+      "name": "Boombah",
+      "bestFor": "Teams that want a sublimated uniform built online and bought straight from the maker",
+      "price": "Per garment with quantity breaks. No setup or design fees",
+      "minimum": "None on sublimation, per its pages",
+      "leadTime": "Two or three weeks, depending on the product. Rush for a fee",
+      "offer": "Boombah makes fully sublimated custom uniforms to order in its own factories and sells them direct through online builders. Its range is deepest in baseball and fastpitch, with basketball and volleyball alongside.",
+      "limits": "Lead times and minimums differ from page to page on its site."
+    },
+    {
+      "name": "Nike Team",
+      "bestFor": "Schools and clubs that want Nike and work with an authorized dealer",
+      "price": "Quoted by the dealer",
+      "minimum": "Ask the dealer",
+      "leadTime": "Built to order through a dealer, often two to three months. Personalized stock is faster",
+      "offer": "Nike Team offers build-to-order uniforms designed in its online builder and placed through an authorized Nike Team dealer, plus stock uniforms that can be personalized with names, numbers or artwork.",
+      "limits": "Build-to-order uniforms often take two to three months."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What to know first",
+      "paragraphs": [
+        "Practice jerseys do not need to be pretty. They need to be tough, light and easy to tell apart.",
+        "Reversible is the best answer in most sports. One jersey per player, two teams on demand, no bag of pinnies that never gets washed.",
+        "Put numbers on them. Coaches call drills by number, and film is easier to break down."
+      ]
+    },
+    {
+      "heading": "How to choose",
+      "paragraphs": [
+        "Two colors: reversible, or a light and dark set.",
+        "Tough: holds up to grabbing and washing.",
+        "Numbers: for drills and film.",
+        "Light: comfortable for long sessions.",
+        "Cheap to replace: low per-piece cost."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Where can I order custom practice jerseys for my team?",
+      "answer": "Wooter fits coaches in any sport who want numbered practice gear that lasts and splits a squad in two. {{priceSentence}} The other companies to compare are Custom Ink, Champro, Boombah and Nike Team."
+    },
+    {
+      "question": "Pinnies or practice jerseys?",
+      "answer": "Pinnies are cheaper. Practice jerseys last longer, fit better and carry numbers."
+    },
+    {
+      "question": "Which sports use reversible practice jerseys?",
+      "answer": "Basketball, lacrosse, soccer and flag football most often."
+    },
+    {
+      "question": "Should practice numbers match game numbers?",
+      "answer": "It helps but is not required."
+    },
+    {
+      "question": "How many extras should we order?",
+      "answer": "Two or three per team."
+    },
+    {
+      "question": "Is there a minimum order?",
+      "answer": "One on most items. Wooter's product pages list a minimum quantity of one, and the price per piece drops as the order grows."
+    }
+  ],
+  "links": [
+    {
+      "label": "Custom v-neck basketball jerseys",
+      "href": "/products/v-neck-basketball-jerseys-basketball"
+    },
+    {
+      "label": "All custom uniforms and apparel",
+      "href": "/search"
+    },
+    {
+      "label": "Design it in the builder",
+      "href": "/apparel-builder"
+    },
+    {
+      "label": "Basketball",
+      "href": "/category/basketball"
+    },
+    {
+      "label": "Soccer",
+      "href": "/category/soccer"
+    },
+    {
+      "label": "Football",
+      "href": "/category/football"
+    },
+    {
+      "label": "Baseball",
+      "href": "/category/baseball"
+    },
+    {
+      "label": "Get a free design",
+      "href": "/design-request/products"
+    }
+  ],
+  "related": [],
+  "price": {
+    "label": "A v-neck basketball jersey",
+    "path": "/products/v-neck-basketball-jerseys-basketball",
+    "t1": "67.49",
+    "t10": "47.49",
+    "t51": "41.24",
+    "checked": "December 3, 2026"
+  },
+  "sources": "Wooter publishes this guide. {{priceSource}} Wooter lead times are from wooter.com on December 3, 2026. The other companies are described from their own websites, read on November 18 and 19, 2026. Prices and lead times change, so confirm with the company before you order."
+}

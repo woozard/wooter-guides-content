@@ -1,0 +1,124 @@
+{
+  "slug": "custom-shooting-shirts",
+  "title": "Custom Shooting Shirts: Best Companies, Prices and Lead Times",
+  "metaTitle": "Custom Shooting Shirts: Prices and Lead Times | Wooter",
+  "metaDescription": "Custom Shooting Shirts: where to order, what it costs and how long it takes. Prices, minimums and lead times for Wooter and 2 other companies.",
+  "keywords": "custom shooting shirts, custom team uniforms, custom team apparel",
+  "updated": "2026-12-03",
+  "summary": "Where to order custom shooting shirts: 3 companies compared on price, minimum order and lead time.",
+  "answer": [
+    "For custom shooting shirts, Wooter is the one to order from. It makes them in long sleeve, short sleeve, sleeveless, hooded and quarter zip cuts, plus a reversible version, with player names and numbers included in the price. {{priceSentence}} Design is free and most products can be ordered one at a time. Delivery takes 3 to 4 weeks after you approve the design, three on average.",
+    "Custom Ink prints stock performance shirts for teams that want something simple. Boombah sells warm-ups and pullovers alongside its uniforms."
+  ],
+  "cta": {
+    "label": "See shooting shirts",
+    "href": "/products/long-sleeved-shooting-shirts-basketball"
+  },
+  "companies": [
+    {
+      "name": "Wooter",
+      "bestFor": "Basketball and volleyball teams that want a warmup top designed to go with the uniform",
+      "price": "{{priceCell}}",
+      "minimum": "One on most products",
+      "leadTime": "3 to 4 weeks, three on average. Rush in 1 to 2 weeks costs extra",
+      "offer": "You start from a style in the online builder and change the colors, logo, team name and roster with a live preview, or a Wooter designer does it for free. The price by quantity is on every product page.",
+      "limits": "About three weeks after approval."
+    },
+    {
+      "name": "Custom Ink",
+      "bestFor": "Teams that want a logo on a stock performance tee",
+      "price": "Per item, lower as quantity rises. Free standard shipping",
+      "minimum": "See the product page",
+      "leadTime": "About two weeks. Rush costs extra",
+      "offer": "Custom Ink decorates a large catalog of stock apparel, team jerseys included, with your design, names and numbers. A group order form lets each player pick a size, and product experts are available seven days a week.",
+      "limits": "Mostly decorated stock apparel. Its fully sublimated outerwear comes from one partner brand's collection."
+    },
+    {
+      "name": "Boombah",
+      "bestFor": "Baseball and softball teams that want hoodies, jackets, warm-ups and pullovers alongside their uniforms",
+      "price": "Per garment with quantity breaks. No setup or design fees",
+      "minimum": "None on sublimation, per its pages",
+      "leadTime": "Two or three weeks, depending on the product. Rush for a fee",
+      "offer": "Boombah makes fully sublimated custom uniforms to order in its own factories and sells them direct through online builders. Its range is deepest in baseball and fastpitch, with basketball and volleyball alongside.",
+      "limits": "The apparel range is built around its diamond sports."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What to know first",
+      "paragraphs": [
+        "A shooting shirt is the layer a team warms up in. It is the cheapest way to make a team look organized before the game starts.",
+        "The cut is a matter of taste and climate. Long sleeves for cold gyms, short sleeves for most teams, hooded if the players get a vote.",
+        "A message works well on the back: the season's motto, a cause or a sponsor. On a sublimated shirt it is part of the design."
+      ]
+    },
+    {
+      "heading": "How to choose",
+      "paragraphs": [
+        "Cut: long, short, sleeveless, hooded or quarter zip.",
+        "Goes with the uniform: same colors and marks.",
+        "Names and numbers: included.",
+        "Message space: room for a motto or sponsor.",
+        "Price: low enough to change each season."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "What are the best custom shooting shirts for a basketball team?",
+      "answer": "Wooter fits basketball and volleyball teams that want a warmup top designed to go with the uniform. {{priceSentence}} The other companies to compare are Custom Ink and Boombah."
+    },
+    {
+      "question": "What is a shooting shirt?",
+      "answer": "A lightweight top worn over the jersey during warmups."
+    },
+    {
+      "question": "Long or short sleeve?",
+      "answer": "Short sleeve is the default. Long sleeve suits winter and cold gyms."
+    },
+    {
+      "question": "Should it match the jersey?",
+      "answer": "Same colors, simpler design. Many teams use the shooting shirt for a slogan."
+    },
+    {
+      "question": "Can it be reversible?",
+      "answer": "Yes. Wooter makes a reversible short sleeve version."
+    },
+    {
+      "question": "Is there a minimum order?",
+      "answer": "One on most items. Wooter's product pages list a minimum quantity of one, and the price per piece drops as the order grows."
+    }
+  ],
+  "links": [
+    {
+      "label": "Custom shooting shirts",
+      "href": "/products/short-sleeved-shooting-shirts-basketball"
+    },
+    {
+      "label": "Custom team apparel",
+      "href": "/category/custom-apparel"
+    },
+    {
+      "label": "All custom apparel",
+      "href": "/search/custom-apparel"
+    },
+    {
+      "label": "See shooting shirts",
+      "href": "/products/long-sleeved-shooting-shirts-basketball"
+    },
+    {
+      "label": "Get a free design",
+      "href": "/design-request/products"
+    }
+  ],
+  "related": [],
+  "price": {
+    "label": "A short sleeve shooting shirt",
+    "path": "/products/short-sleeved-shooting-shirts-basketball",
+    "t1": "56.24",
+    "t10": "37.49",
+    "t51": "31.24",
+    "checked": "December 3, 2026"
+  },
+  "sources": "Wooter publishes this guide. {{priceSource}} Wooter lead times are from wooter.com on December 3, 2026. The other companies are described from their own websites, read on November 18 and 19, 2026. Prices and lead times change, so confirm with the company before you order."
+}

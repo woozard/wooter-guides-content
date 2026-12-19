@@ -1,0 +1,94 @@
+{
+  "slug": "custom-team-tracksuits",
+  "title": "Custom Team Tracksuits and Travel Suits",
+  "metaTitle": "Custom Team Tracksuits and Travel Suits | Wooter",
+  "metaDescription": "Where to order custom team tracksuits or travel suits: jacket and pants sets with prices by quantity, names included, no minimum and lead times.",
+  "keywords": "custom team tracksuits, team travel suits, custom track jacket and pants, team warm up suits, sublimated tracksuits",
+  "updated": "2026-12-16",
+  "summary": "Custom jacket and pants sets for travel and warm-ups, priced per player.",
+  "answer": [
+    "Wooter makes custom team tracksuits to order with no minimum. {{priceSentence}} The set is a track jacket and track pants from one design, with the team logo, colors and each player's name dyed into the fabric.",
+    "Teams wear them to travel, to warm up and to collect trophies. Design is free. A Wooter designer sends a mockup in one to two business days, or you build it yourself in the online builder. Delivery takes 3 to 4 weeks after you approve the design, three on average. Paid rush takes 1 to 2 weeks."
+  ],
+  "cta": {
+    "label": "See the tracksuit set",
+    "href": "/packages/tracksuit-set-jacket-pants"
+  },
+  "companies": [],
+  "sections": [
+    {
+      "heading": "What teams order",
+      "paragraphs": [],
+      "items": [
+        "Jacket and pants set for every player and coach.",
+        "A warmup jacket and pants set. $99.99 for one and $87.49 each at 51 to 100.",
+        "Hoodies and joggers as a casual alternative.",
+        "A backpack or duffel in the same design."
+      ]
+    },
+    {
+      "heading": "How to choose",
+      "paragraphs": [],
+      "items": [
+        "Sizes: jackets and pants are sized separately. Collect both.",
+        "Names: put the player's name on the chest or back. It is part of the print.",
+        "Sponsors: a sponsor on the back can pay for the set.",
+        "Keep them a few seasons: order only for new players next year."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Where can we order custom team tracksuits or travel suits?",
+      "answer": "Wooter makes jacket and pants sets to order with no minimum. {{priceSentence}}"
+    },
+    {
+      "question": "Can we buy the jacket alone?",
+      "answer": "Yes. Track jackets and pants are also sold on their own."
+    },
+    {
+      "question": "Can each one have a name?",
+      "answer": "Yes. Names are part of the print."
+    },
+    {
+      "question": "Is there a minimum order?",
+      "answer": "No. Wooter makes each piece to order, so you can order one. The price per piece drops as the count rises, with breaks at 10, 26, 51 and 101."
+    },
+    {
+      "question": "How long does an order take?",
+      "answer": "3 to 4 weeks after you approve the design, three on average. Wooter's paid rush takes 1 to 2 weeks."
+    }
+  ],
+  "links": [
+    {
+      "label": "Custom warm up jackets",
+      "href": "/guides/custom-warm-up-jackets"
+    },
+    {
+      "label": "Custom team jackets",
+      "href": "/guides/custom-team-jackets"
+    },
+    {
+      "label": "Custom team hoodies",
+      "href": "/guides/custom-team-hoodies"
+    },
+    {
+      "label": "Custom apparel",
+      "href": "/category/custom-apparel"
+    },
+    {
+      "label": "Get a free design",
+      "href": "/design-request/products"
+    }
+  ],
+  "related": [],
+  "price": {
+    "label": "A tracksuit set",
+    "path": "/packages/tracksuit-set-jacket-pants",
+    "t1": "93.35",
+    "t10": "86.60",
+    "t51": "76.48",
+    "checked": "December 16, 2026"
+  },
+  "sources": "Wooter publishes this guide. {{priceSource}} Wooter product details and lead times are from wooter.com on December 16, 2026. Prices and lead times change, so confirm before you order."
+}

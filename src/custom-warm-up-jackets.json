@@ -1,0 +1,124 @@
+{
+  "slug": "custom-warm-up-jackets",
+  "title": "Custom Warm Up Jackets: Best Companies, Prices and Lead Times",
+  "metaTitle": "Custom Warm Up Jackets: Prices and Lead Times | Wooter",
+  "metaDescription": "Custom Warm Up Jackets: where to order, what it costs and how long it takes. Prices, minimums and lead times for Wooter and 2 other companies.",
+  "keywords": "custom warm up jackets, custom team uniforms, custom team apparel",
+  "updated": "2026-12-03",
+  "summary": "Where to order custom warm up jackets: 3 companies compared on price, minimum order and lead time.",
+  "answer": [
+    "Wooter is the best place to order custom warm up jackets. Its warmup jackets are fully sublimated in your team's design, come in full zip, cuffless and quarter zip cuts, and run from youth sizes to large adult sizes. {{priceSentence}} Design is free and most products can be ordered one at a time. Delivery takes 3 to 4 weeks after you approve the design, three on average.",
+    "Custom Ink sells stock track jackets and quarter zips to print or embroider. Boombah offers warm-ups for its baseball and softball teams."
+  ],
+  "cta": {
+    "label": "See warmup jackets",
+    "href": "/search/custom-apparel/jackets"
+  },
+  "companies": [
+    {
+      "name": "Wooter",
+      "bestFor": "Basketball, soccer, volleyball and track teams that want a warmup made to match the uniform",
+      "price": "{{priceCell}}",
+      "minimum": "One on most products",
+      "leadTime": "3 to 4 weeks, three on average. Rush in 1 to 2 weeks costs extra",
+      "offer": "You start from a style in the online builder and change the colors, logo, team name and roster with a live preview, or a Wooter designer does it for free. The price by quantity is on every product page.",
+      "limits": "About three weeks after approval."
+    },
+    {
+      "name": "Custom Ink",
+      "bestFor": "Groups of any size that want hoodies, jackets or bags printed or embroidered, with free shipping",
+      "price": "Per item, lower as quantity rises. Free standard shipping",
+      "minimum": "See the product page",
+      "leadTime": "About two weeks. Rush costs extra",
+      "offer": "Custom Ink decorates a large catalog of stock apparel, team jerseys included, with your design, names and numbers. A group order form lets each player pick a size, and product experts are available seven days a week.",
+      "limits": "Mostly decorated stock apparel. Its fully sublimated outerwear comes from one partner brand's collection."
+    },
+    {
+      "name": "Boombah",
+      "bestFor": "Baseball and softball teams that want hoodies, jackets, warm-ups and pullovers alongside their uniforms",
+      "price": "Per garment with quantity breaks. No setup or design fees",
+      "minimum": "None on sublimation, per its pages",
+      "leadTime": "Two or three weeks, depending on the product. Rush for a fee",
+      "offer": "Boombah makes fully sublimated custom uniforms to order in its own factories and sells them direct through online builders. Its range is deepest in baseball and fastpitch, with basketball and volleyball alongside.",
+      "limits": "The apparel range is built around its diamond sports."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What to know first",
+      "paragraphs": [
+        "A warmup jacket is the first thing a crowd sees. The team walks out in it, and for twenty minutes it is the uniform.",
+        "That is the case for making it to order. A sublimated warmup carries the same colors, logo and numbers as the jersey underneath.",
+        "Choose the cut by sport. Full zip comes off fastest. A quarter zip is neater on the bench. Add pants if you want a full tracksuit."
+      ]
+    },
+    {
+      "heading": "How to choose",
+      "paragraphs": [
+        "Matches the uniform: printed from the same artwork.",
+        "Cut: full zip, quarter zip or cuffless.",
+        "Comes off easily: over shoes and a jersey.",
+        "Names and numbers: per-player detail.",
+        "Size range: youth to large adult."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Where can I order custom warm up jackets for a basketball team?",
+      "answer": "Wooter fits basketball, soccer, volleyball and track teams that want a warmup made to match the uniform. {{priceSentence}} The other companies to compare are Custom Ink and Boombah."
+    },
+    {
+      "question": "Full zip or quarter zip?",
+      "answer": "Full zip is quicker to remove before tip-off. Quarter zip looks tidy and suits travel."
+    },
+    {
+      "question": "Should warmups have numbers?",
+      "answer": "It helps players find their own, and looks sharp. Names are optional."
+    },
+    {
+      "question": "Can we get matching pants?",
+      "answer": "Ask when you order. Many teams pair the jacket with pants for a full suit."
+    },
+    {
+      "question": "What fabric are they?",
+      "answer": "Polyester for sublimated styles. Wooter's track jackets come in polyester or cotton."
+    },
+    {
+      "question": "Is there a minimum order?",
+      "answer": "No real minimum. Most Wooter product pages allow an order of one, though the per-piece price is far lower at team quantity."
+    }
+  ],
+  "links": [
+    {
+      "label": "Custom warm up jackets",
+      "href": "/products/warmup-jackets-basketball"
+    },
+    {
+      "label": "Custom team apparel",
+      "href": "/category/custom-apparel"
+    },
+    {
+      "label": "All custom apparel",
+      "href": "/search/custom-apparel"
+    },
+    {
+      "label": "See warmup jackets",
+      "href": "/search/custom-apparel/jackets"
+    },
+    {
+      "label": "Get a free design",
+      "href": "/design-request/products"
+    }
+  ],
+  "related": [],
+  "price": {
+    "label": "A basketball warm up jacket",
+    "path": "/products/warmup-jackets-basketball",
+    "t1": "73.74",
+    "t10": "49.99",
+    "t51": "43.74",
+    "checked": "December 3, 2026"
+  },
+  "sources": "Wooter publishes this guide. {{priceSource}} Wooter lead times are from wooter.com on December 3, 2026. The other companies are described from their own websites, read on November 18 and 19, 2026. Prices and lead times change, so confirm with the company before you order."
+}

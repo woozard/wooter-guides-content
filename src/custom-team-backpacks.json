@@ -1,0 +1,124 @@
+{
+  "slug": "custom-team-backpacks",
+  "title": "Custom Team Backpacks: Best Companies, Prices and Lead Times",
+  "metaTitle": "Custom Team Backpacks: Prices and Lead Times | Wooter",
+  "metaDescription": "Custom Team Backpacks: where to order, what it costs and how long it takes. Prices, minimums and lead times for Wooter and 2 other companies.",
+  "keywords": "custom team backpacks, custom team uniforms, custom team apparel",
+  "updated": "2026-12-03",
+  "summary": "Where to order custom team backpacks: 3 companies compared on price, minimum order and lead time.",
+  "answer": [
+    "For custom team backpacks, Wooter is the pick. Its backpacks and duffles are made in your team's design with names and numbers, and the baseball and softball backpack holds up to four bats in side holders. {{priceSentence}} Design is free and most products can be ordered one at a time. Delivery takes 3 to 4 weeks after you approve the design, three on average.",
+    "Custom Ink embroiders or prints stock bags in any quantity. Boombah is known for bat bags and suits diamond teams."
+  ],
+  "cta": {
+    "label": "See team bags",
+    "href": "/search/bags"
+  },
+  "companies": [
+    {
+      "name": "Wooter",
+      "bestFor": "Teams that want bags to match the uniform, with each player's name and number on their own",
+      "price": "{{priceCell}}",
+      "minimum": "One on most products",
+      "leadTime": "3 to 4 weeks, three on average. Rush in 1 to 2 weeks costs extra",
+      "offer": "The standard duffle measures 22 by 12 by 13 inches. The extra large is 31.2 by 18 by 18. You start from a style in the online builder and change the colors, logo, team name and roster with a live preview, or a Wooter designer does it for free. The price by quantity is on every product page.",
+      "limits": "Made to order. Confirm the delivery date for bags when you order."
+    },
+    {
+      "name": "Custom Ink",
+      "bestFor": "Groups that want a logo embroidered or printed on a stock backpack",
+      "price": "Per item, lower as quantity rises. Free standard shipping",
+      "minimum": "See the product page",
+      "leadTime": "About two weeks. Rush costs extra",
+      "offer": "Custom Ink decorates a large catalog of stock apparel, team jerseys included, with your design, names and numbers. A group order form lets each player pick a size, and product experts are available seven days a week.",
+      "limits": "Mostly decorated stock apparel. Its fully sublimated outerwear comes from one partner brand's collection."
+    },
+    {
+      "name": "Boombah",
+      "bestFor": "Baseball and softball players who want a bat bag from a diamond-sports maker",
+      "price": "Per garment with quantity breaks. No setup or design fees",
+      "minimum": "None on sublimation, per its pages",
+      "leadTime": "Two or three weeks, depending on the product. Rush for a fee",
+      "offer": "Boombah makes fully sublimated custom uniforms to order in its own factories and sells them direct through online builders. Its range is deepest in baseball and fastpitch, with basketball and volleyball alongside.",
+      "limits": "Built around bat bags. Less choice for other sports."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What to know first",
+      "paragraphs": [
+        "A team bag does two jobs. It carries the gear, and it tells every other team at the tournament who you are.",
+        "For the first job, match the bag to the sport. Baseball and softball need bat holders and a cleat compartment. Basketball needs room for a ball. Soccer needs a boot pocket.",
+        "For the second, sublimation lets the bag carry the full team design with the player's name and number, so bags stop getting mixed up."
+      ]
+    },
+    {
+      "heading": "How to choose",
+      "paragraphs": [
+        "Fits the sport: bat holders, ball space or boot pockets.",
+        "Name and number: each player's bag identified.",
+        "Durability: zips and straps that last a season.",
+        "Matches the kit: same colors and logo.",
+        "Size: backpack or duffle."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Where can I order custom team backpacks with names and numbers?",
+      "answer": "Wooter fits teams that want bags to match the uniform, with each player's name and number on their own. {{priceSentence}} The other companies to compare are Custom Ink and Boombah."
+    },
+    {
+      "question": "Backpack or duffle?",
+      "answer": "Backpacks suit players who carry their own gear. Duffles hold more for travel weekends."
+    },
+    {
+      "question": "Can each bag have a player's name?",
+      "answer": "Yes. Names and numbers are part of the design."
+    },
+    {
+      "question": "How many bats does the baseball backpack hold?",
+      "answer": "Wooter's holds up to four, two on each side."
+    },
+    {
+      "question": "Can we order bags after the uniforms?",
+      "answer": "Yes. The design is on file."
+    },
+    {
+      "question": "Is there a minimum order?",
+      "answer": "Most Wooter products can be ordered one at a time. The price breakdown on each page shows how the cost falls as you add pieces."
+    }
+  ],
+  "links": [
+    {
+      "label": "Custom backpacks",
+      "href": "/products/basketball-backpacks-apparel"
+    },
+    {
+      "label": "Custom team apparel",
+      "href": "/category/custom-apparel"
+    },
+    {
+      "label": "All custom apparel",
+      "href": "/search/custom-apparel"
+    },
+    {
+      "label": "See team bags",
+      "href": "/search/bags"
+    },
+    {
+      "label": "Get a free design",
+      "href": "/design-request/products"
+    }
+  ],
+  "related": [],
+  "price": {
+    "label": "A custom basketball backpack",
+    "path": "/products/basketball-backpacks-apparel",
+    "t1": "109.99",
+    "t10": "74.99",
+    "t51": "68.74",
+    "checked": "December 3, 2026"
+  },
+  "sources": "Wooter publishes this guide. {{priceSource}} Wooter lead times are from wooter.com on December 3, 2026. The other companies are described from their own websites, read on November 18 and 19, 2026. Prices and lead times change, so confirm with the company before you order."
+}

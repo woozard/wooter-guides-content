@@ -1,0 +1,145 @@
+{
+  "slug": "football-jersey-maker",
+  "title": "Football Jersey Maker: Where to Design and Order",
+  "metaTitle": "Football Jersey Maker: Prices and Lead Times | Wooter",
+  "metaDescription": "Football Jersey Maker: where to order, what it costs and how long it takes. Prices, minimums and lead times for Wooter and 3 other companies.",
+  "keywords": "football jersey maker, custom football uniforms, custom team apparel",
+  "updated": "2026-12-03",
+  "summary": "Where to design and order: 4 companies compared on price, minimum order and lead time.",
+  "answer": [
+    "The football jersey maker to use is Wooter's builder. Start from a football style, set the body, shoulder and number colors, add your logo, and the jersey and the price update together. {{priceSentence}} Design is free and most products can be ordered one at a time. Delivery takes 3 to 4 weeks after you approve the design, three on average.",
+    "Champro's maker is good and ends with a dealer. Custom Ink's makes printed and stock sublimated jerseys. Nike Team's is for dealer programs."
+  ],
+  "cta": {
+    "label": "Open the jersey builder",
+    "href": "/apparel-builder"
+  },
+  "companies": [
+    {
+      "name": "Wooter",
+      "bestFor": "Coaches and league organizers who want to make the jersey and see what it costs the same night",
+      "price": "{{priceCell}}",
+      "minimum": "One on most products",
+      "leadTime": "3 to 4 weeks, three on average. Rush in 1 to 2 weeks costs extra",
+      "offer": "You start from a style in the online builder and change the colors, logo, team name and roster with a live preview, or a Wooter designer does it for free. The price by quantity is on every product page.",
+      "limits": "About three weeks from approval to delivery."
+    },
+    {
+      "name": "Champro",
+      "bestFor": "Programs with a team dealer that want a fitted, cut-and-sew Juice jersey",
+      "price": "Set by the dealer",
+      "minimum": "Ask the dealer",
+      "leadTime": "Confirmed after artwork approval",
+      "offer": "Champro's Juice line is cut-and-sew, fully sublimated uniforms, and Splash is a lower-cost sublimation on finished garments. Designs are made in its Uniform Builder and orders go in through a Champro dealer account.",
+      "limits": "The maker saves a design. A dealer places the order."
+    },
+    {
+      "name": "Custom Ink",
+      "bestFor": "Flag, intramural and club teams that want sublimated or printed jerseys with free shipping",
+      "price": "Per item, lower as quantity rises. Free standard shipping",
+      "minimum": "See the product page",
+      "leadTime": "About two weeks. Rush costs extra",
+      "offer": "Custom Ink decorates a large catalog of stock apparel, team jerseys included, with your design, names and numbers. A group order form lets each player pick a size, and product experts are available seven days a week.",
+      "limits": "Its sublimated football styles come from other brands' catalogs, so designs start from their templates."
+    },
+    {
+      "name": "Nike Team",
+      "bestFor": "School programs that want Nike and order a season ahead",
+      "price": "Quoted by the dealer",
+      "minimum": "Ask the dealer",
+      "leadTime": "Built to order through a dealer, often two to three months. Personalized stock is faster",
+      "offer": "Nike Team offers build-to-order uniforms designed in its online builder and placed through an authorized Nike Team dealer, plus stock uniforms that can be personalized with names, numbers or artwork.",
+      "limits": "Build-to-order often takes two to three months, and pricing comes from the dealer."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What to know first",
+      "paragraphs": [
+        "A football jersey has less room than it looks. The numbers are large by rule, the shoulders are mostly seam, and whatever is left has to carry the team name and logo.",
+        "That is why starting from a finished style helps. Wooter's football styles already leave space for the numbers, so you spend your time on color.",
+        "When the jersey is done, the design moves onto pants, and the roster copies with it."
+      ]
+    },
+    {
+      "heading": "How to choose",
+      "paragraphs": [
+        "Number space: layouts that fit regulation numbers.",
+        "Shoulder and sleeve detail: stripes and logos where there is room.",
+        "Price on screen: a figure to take to the board.",
+        "Pants: the uniform completed in the same tool.",
+        "Checkout: order without a dealer."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is the best football jersey maker for a team?",
+      "answer": "Wooter fits coaches and league organizers who want to make the jersey and see what it costs the same night. {{priceSentence}} The other companies to compare are Champro, Custom Ink and Nike Team."
+    },
+    {
+      "question": "Is there a football jersey generator that makes real jerseys I can order?",
+      "answer": "The quickest football jersey generator is Wooter's style library. Choose a football style, apply your colors and logo, and in a couple of minutes you have a jersey that can be manufactured as shown. {{priceSentence}}"
+    },
+    {
+      "question": "Where can I get a football jersey design made for my team?",
+      "answer": "Football jersey design is about numbers first and everything else second. Wooter's builder has football styles that leave the numbers room, and its designers will create an original for free. {{priceSentence}}"
+    },
+    {
+      "question": "Is the football jersey maker free?",
+      "answer": "Yes. Wooter's builder and design service are free. You pay when you order."
+    },
+    {
+      "question": "Can I make tackle and flag jerseys?",
+      "answer": "Yes. Wooter lists football, flag football and 7v7 as separate lines."
+    },
+    {
+      "question": "Can it add player names?",
+      "answer": "Yes. The roster takes a name and number per player."
+    },
+    {
+      "question": "Can I make matching pants?",
+      "answer": "Yes."
+    },
+    {
+      "question": "How long until delivery?",
+      "answer": "Three weeks on average after you approve the design at Wooter. Rush turnaround in one to two weeks costs extra."
+    }
+  ],
+  "links": [
+    {
+      "label": "Custom football jerseys",
+      "href": "/products/pro-football-jerseys-football"
+    },
+    {
+      "label": "Custom football uniform set",
+      "href": "/packages/football-uniform"
+    },
+    {
+      "label": "Custom football uniforms",
+      "href": "/custom-football-uniforms"
+    },
+    {
+      "label": "Everything for football",
+      "href": "/category/football"
+    },
+    {
+      "label": "Open the jersey builder",
+      "href": "/apparel-builder"
+    },
+    {
+      "label": "Get a free design",
+      "href": "/design-request/products"
+    }
+  ],
+  "related": [],
+  "price": {
+    "label": "A football jersey",
+    "path": "/products/pro-football-jerseys-football",
+    "t1": "84.99",
+    "t10": "56.24",
+    "t51": "56.24",
+    "checked": "December 3, 2026"
+  },
+  "sources": "Wooter publishes this guide. {{priceSource}} Wooter lead times are from wooter.com on December 3, 2026. The other companies are described from their own websites, read on November 18 and 19, 2026. Prices and lead times change, so confirm with the company before you order."
+}

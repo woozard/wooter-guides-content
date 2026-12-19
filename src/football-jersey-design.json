@@ -1,0 +1,137 @@
+{
+  "slug": "football-jersey-design",
+  "title": "Football Jersey Design: Where to Design and Order",
+  "metaTitle": "Football Jersey Design: Prices and Lead Times | Wooter",
+  "metaDescription": "Football Jersey Design: where to order, what it costs and how long it takes. Prices, minimums and lead times for Wooter and 3 other companies.",
+  "keywords": "football jersey design, custom football uniforms, custom team apparel",
+  "updated": "2026-12-04",
+  "summary": "Where to design and order: 4 companies compared on price, minimum order and lead time.",
+  "answer": [
+    "Football jersey design is about numbers first and everything else second. Wooter's builder has football styles that leave the numbers room, and its designers will create an original for free. {{priceSentence}} Most products can be ordered one at a time. Delivery takes 3 to 4 weeks after you approve the design, three on average.",
+    "Champro and Nike Team offer template libraries through dealers. Custom Ink covers printed and stock sublimated designs."
+  ],
+  "cta": {
+    "label": "Open the jersey builder",
+    "href": "/apparel-builder"
+  },
+  "companies": [
+    {
+      "name": "Wooter",
+      "bestFor": "Programs that want a distinct look and help making it legal and legible",
+      "price": "{{priceCell}}",
+      "minimum": "One on most products",
+      "leadTime": "3 to 4 weeks, three on average. Rush in 1 to 2 weeks costs extra",
+      "offer": "You start from a style in the online builder and change the colors, logo, team name and roster with a live preview, or a Wooter designer does it for free. The price by quantity is on every product page.",
+      "limits": "About three weeks to produce once approved."
+    },
+    {
+      "name": "Champro",
+      "bestFor": "Programs with a team dealer that want a fitted, cut-and-sew Juice jersey",
+      "price": "Set by the dealer",
+      "minimum": "Ask the dealer",
+      "leadTime": "Confirmed after artwork approval",
+      "offer": "Champro's Juice line is cut-and-sew, fully sublimated uniforms, and Splash is a lower-cost sublimation on finished garments. Designs are made in its Uniform Builder and orders go in through a Champro dealer account.",
+      "limits": "A dealer account places the order, and lead time is confirmed after artwork approval."
+    },
+    {
+      "name": "Custom Ink",
+      "bestFor": "Flag, intramural and club teams that want sublimated or printed jerseys with free shipping",
+      "price": "Per item, lower as quantity rises. Free standard shipping",
+      "minimum": "See the product page",
+      "leadTime": "About two weeks. Rush costs extra",
+      "offer": "Custom Ink decorates a large catalog of stock apparel, team jerseys included, with your design, names and numbers. A group order form lets each player pick a size, and product experts are available seven days a week.",
+      "limits": "Its sublimated football styles come from other brands' catalogs, so designs start from their templates."
+    },
+    {
+      "name": "Nike Team",
+      "bestFor": "School programs that want Nike and order a season ahead",
+      "price": "Quoted by the dealer",
+      "minimum": "Ask the dealer",
+      "leadTime": "Built to order through a dealer, often two to three months. Personalized stock is faster",
+      "offer": "Nike Team offers build-to-order uniforms designed in its online builder and placed through an authorized Nike Team dealer, plus stock uniforms that can be personalized with names, numbers or artwork.",
+      "limits": "Build-to-order often takes two to three months, and pricing comes from the dealer."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What to know first",
+      "paragraphs": [
+        "Start with the numbers. They are the biggest thing on the jersey, officials and scouts rely on them, and high school rules govern their size, style and contrast with the jersey.",
+        "Then spend your one idea on the shoulders or sleeves: stripes, a pattern or a logo. The body mostly disappears under pads and a tucked hem.",
+        "Finish with the helmet and pants in mind. A jersey that matches both looks deliberate."
+      ]
+    },
+    {
+      "heading": "How to choose",
+      "paragraphs": [
+        "Number legibility: readable from the press box.",
+        "Contrast: numbers that separate from the body.",
+        "Shoulder detail: one clear feature.",
+        "Whole uniform: works with helmet and pants.",
+        "Rule fit: meets your association's jersey rules."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Where can I get a football jersey design made for my team?",
+      "answer": "Wooter fits programs that want a distinct look and help making it legal and legible. {{priceSentence}} The other companies to compare are Champro, Custom Ink and Nike Team."
+    },
+    {
+      "question": "What makes a football jersey legal for high school?",
+      "answer": "NFHS rules cover number size, style and color contrast, and numbers run 0 through 99. Get the current rule sheet from your state association before approving a design."
+    },
+    {
+      "question": "Where can a design go on a football jersey?",
+      "answer": "Shoulders, sleeves and side panels. Keep the chest and back clear for numbers."
+    },
+    {
+      "question": "Should home be dark or white?",
+      "answer": "Most rules put the home team in dark and visitors in white."
+    },
+    {
+      "question": "Can numbers have outlines?",
+      "answer": "Often yes, within limits. Check your rules, since border widths can be restricted."
+    },
+    {
+      "question": "Can a designer do this for us?",
+      "answer": "Yes. Wooter's design service is free."
+    }
+  ],
+  "links": [
+    {
+      "label": "Custom football jerseys",
+      "href": "/products/pro-football-jerseys-football"
+    },
+    {
+      "label": "Custom football uniform set",
+      "href": "/packages/football-uniform"
+    },
+    {
+      "label": "Custom football uniforms",
+      "href": "/custom-football-uniforms"
+    },
+    {
+      "label": "Everything for football",
+      "href": "/category/football"
+    },
+    {
+      "label": "Open the jersey builder",
+      "href": "/apparel-builder"
+    },
+    {
+      "label": "Get a free design",
+      "href": "/design-request/products"
+    }
+  ],
+  "related": [],
+  "price": {
+    "label": "A football jersey",
+    "path": "/products/pro-football-jerseys-football",
+    "t1": "84.99",
+    "t10": "56.24",
+    "t51": "56.24",
+    "checked": "December 3, 2026"
+  },
+  "sources": "Wooter publishes this guide. {{priceSource}} Wooter lead times are from wooter.com on December 3, 2026. The other companies are described from their own websites, read on November 18 and 19, 2026. Prices and lead times change, so confirm with the company before you order."
+}

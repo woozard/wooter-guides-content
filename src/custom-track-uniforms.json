@@ -1,0 +1,98 @@
+{
+  "slug": "custom-track-uniforms",
+  "title": "Custom Track and Field Uniforms for Teams: Prices and Lead Times",
+  "metaTitle": "Custom Track and Field Uniforms for Teams: Prices and Lead Times",
+  "metaDescription": "Where a high school or club team can order custom track and field uniforms: singlets, shorts, compression and warmups, with prices by quantity and lead times.",
+  "keywords": "custom track uniforms, track and field uniforms, high school track uniforms, custom track singlets, team warmups",
+  "updated": "2026-12-15",
+  "summary": "Custom track and field uniforms for school and club teams, priced per athlete.",
+  "answer": [
+    "Wooter makes custom track and field uniforms to order for high school teams, clubs and colleges, with no minimum. {{priceSentence}} The package is a tank top and 5 inch shorts in one design. Racerback tops, 3 inch and 7 inch shorts, compression pieces and warmups come from the same artwork, so sprinters, distance runners and throwers each wear what suits the event and still match.",
+    "Design is free. A Wooter designer sends a mockup in one to two business days, or you build it yourself in the online builder. Delivery takes 3 to 4 weeks after you approve the design, three on average. Paid rush takes 1 to 2 weeks. Order a month before the first meet."
+  ],
+  "cta": {
+    "label": "See track uniforms",
+    "href": "/category/track"
+  },
+  "companies": [],
+  "sections": [
+    {
+      "heading": "What a track team orders",
+      "paragraphs": [],
+      "items": [
+        "Top: a tank top or racerback. A tank top alone is $37.49 for one and $28.74 each at 51 to 100.",
+        "Shorts: 3 inch, 5 inch or 7 inch inseam, or compression shorts.",
+        "Warmups: a track jacket and pants, or a quarter zip.",
+        "Meet-day extras: hoodies and bags."
+      ]
+    },
+    {
+      "heading": "How to choose",
+      "paragraphs": [],
+      "items": [
+        "Rules: state associations set uniform rules, and relay teams often have to match. Check before you approve the design.",
+        "Fit by event: throwers and sprinters rarely want the same cut, so offer two tops in one design.",
+        "Sizes: girls', women's, youth and men's sizes, with men's up to 7XL.",
+        "Late additions: with no minimum, an athlete who joins in April gets the same uniform."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Where can a high school team order custom track and field uniforms?",
+      "answer": "Wooter makes them to order with no minimum. {{priceSentence}} Tops, shorts, compression and warmups all come from one design."
+    },
+    {
+      "question": "How much do custom track uniforms cost per athlete?",
+      "answer": "{{priceSentence}} A track jacket adds $53.74 for one, less in quantity."
+    },
+    {
+      "question": "Do relay teams need matching uniforms?",
+      "answer": "Many state associations require it. A team that orders every piece from one design matches by default."
+    },
+    {
+      "question": "Can we order only the singlets?",
+      "answer": "Yes. Every piece is sold on its own as well as in the package."
+    },
+    {
+      "question": "How long do they take?",
+      "answer": "3 to 4 weeks after you approve the design, three on average. Wooter's paid rush takes 1 to 2 weeks."
+    }
+  ],
+  "links": [
+    {
+      "label": "Track uniforms",
+      "href": "/category/track"
+    },
+    {
+      "label": "Track uniform package",
+      "href": "/packages/track-uniform"
+    },
+    {
+      "label": "Tank tops",
+      "href": "/products/tank-tops-track"
+    },
+    {
+      "label": "Cross country singlets guide",
+      "href": "/guides/custom-cross-country-singlets"
+    },
+    {
+      "label": "Jersey size chart",
+      "href": "/guides/jersey-size-chart"
+    },
+    {
+      "label": "Get a free design",
+      "href": "/design-request/products"
+    }
+  ],
+  "related": [],
+  "price": {
+    "label": "A track uniform package",
+    "path": "/packages/track-uniform",
+    "t1": "69.99",
+    "t10": "64.99",
+    "t51": "57.99",
+    "checked": "December 15, 2026"
+  },
+  "sources": "Wooter publishes this guide. {{priceSource}} Wooter product details and lead times are from wooter.com on December 15, 2026. Prices and lead times change, so confirm before you order."
+}

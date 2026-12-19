@@ -1,0 +1,94 @@
+{
+  "slug": "custom-team-hats",
+  "title": "Custom Team Hats for Baseball Teams and Leagues",
+  "metaTitle": "Custom Team Hats for Baseball Teams and Leagues | Wooter",
+  "metaDescription": "Where a baseball team can order custom team hats that match its jerseys: prices by quantity, no minimum, styles and lead times.",
+  "keywords": "custom team hats, custom baseball hats, team caps, baseball team hats, custom beanies",
+  "updated": "2026-12-15",
+  "summary": "Custom hats that match the uniforms, with the price at each team size.",
+  "answer": [
+    "Wooter makes custom team hats with no minimum, so a baseball team can match its caps to its jerseys in one order. {{priceSentence}} That is the adjustable baseball hat in cotton twill. Premium and flex styles cost more, and beanies are $42.49 for one and $24.99 each at 51 to 100.",
+    "Send the team logo and colors and a Wooter designer mocks up the hat for free in one to two business days. Delivery takes 3 to 4 weeks after you approve the design, three on average. Order hats with the uniforms so both arrive together."
+  ],
+  "cta": {
+    "label": "See team hats",
+    "href": "/category/headwear"
+  },
+  "companies": [],
+  "sections": [
+    {
+      "heading": "Hat styles",
+      "paragraphs": [],
+      "items": [
+        "Adjustable baseball hat: one size with a snapback closure, the easy choice for youth teams.",
+        "Flex hat: a fitted feel without measuring every head.",
+        "Premium styles: a heavier build. $76.86 for one and $52.49 each at 51 to 100.",
+        "Beanies and bucket hats for fall ball, coaches and fans."
+      ]
+    },
+    {
+      "heading": "How to choose",
+      "paragraphs": [],
+      "items": [
+        "Sizing: adjustable hats mean you do not collect head sizes from 12 kids.",
+        "Match: use the same logo file as the jersey so the colors line up.",
+        "Quantity: the price per hat drops at 10, 26 and 51.",
+        "Replacements: with no minimum, a lost hat is a one-piece reorder."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Where can a baseball team order custom team hats?",
+      "answer": "Wooter makes them to order with no minimum. {{priceSentence}}"
+    },
+    {
+      "question": "How much do custom team hats cost?",
+      "answer": "{{priceSentence}}"
+    },
+    {
+      "question": "Can we order hats and jerseys together?",
+      "answer": "Yes. One designer works from the same logo and colors, and the order ships together."
+    },
+    {
+      "question": "Is there a minimum order?",
+      "answer": "No. Wooter makes each piece to order, so you can order one. The price per piece drops as the count rises, with breaks at 10, 26 and 51."
+    },
+    {
+      "question": "How long do they take?",
+      "answer": "3 to 4 weeks after you approve the design, three on average."
+    }
+  ],
+  "links": [
+    {
+      "label": "Team hats",
+      "href": "/category/headwear"
+    },
+    {
+      "label": "Adjustable baseball hats",
+      "href": "/products/custom-adjustable-baseball-hats-headwear"
+    },
+    {
+      "label": "Custom youth baseball jerseys guide",
+      "href": "/guides/custom-youth-baseball-jerseys"
+    },
+    {
+      "label": "Baseball uniform packages guide",
+      "href": "/guides/baseball-uniform-packages"
+    },
+    {
+      "label": "Get a free design",
+      "href": "/design-request/products"
+    }
+  ],
+  "related": [],
+  "price": {
+    "label": "An adjustable baseball hat",
+    "path": "/products/custom-adjustable-baseball-hats-headwear",
+    "t1": "63.74",
+    "t10": "46.86",
+    "t51": "41.24",
+    "checked": "December 15, 2026"
+  },
+  "sources": "Wooter publishes this guide. {{priceSource}} Wooter product details and lead times are from wooter.com on December 15, 2026. Prices and lead times change, so confirm before you order."
+}

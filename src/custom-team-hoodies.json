@@ -1,0 +1,124 @@
+{
+  "slug": "custom-team-hoodies",
+  "title": "Custom Team Hoodies: Best Companies, Prices and Lead Times",
+  "metaTitle": "Custom Team Hoodies: Prices and Lead Times | Wooter",
+  "metaDescription": "Custom Team Hoodies: where to order, what it costs and how long it takes. Prices, minimums and lead times for Wooter and 2 other companies.",
+  "keywords": "custom team hoodies, custom team uniforms, custom team apparel",
+  "updated": "2026-12-03",
+  "summary": "Where to order custom team hoodies: 3 companies compared on price, minimum order and lead time.",
+  "answer": [
+    "Wooter makes the best custom team hoodies for teams that want the hoodie to match the uniform. They come fully sublimated or in a cotton blend with embroidery, vinyl or tackle twill, and player names and numbers are included. {{priceSentence}} Design is free and most products can be ordered one at a time. Delivery takes 3 to 4 weeks after you approve the design, three on average.",
+    "Custom Ink is the easy choice for a printed or embroidered stock hoodie in any quantity. Boombah offers hoodies alongside its baseball and softball uniforms."
+  ],
+  "cta": {
+    "label": "See team hoodies",
+    "href": "/search/custom-apparel/hoodies"
+  },
+  "companies": [
+    {
+      "name": "Wooter",
+      "bestFor": "Teams that want a hoodie in their exact colors and design, with each player's name and number",
+      "price": "{{priceCell}}",
+      "minimum": "One on most products",
+      "leadTime": "3 to 4 weeks, three on average. Rush in 1 to 2 weeks costs extra",
+      "offer": "Bigger orders pay less per piece. You start from a style in the online builder and change the colors, logo, team name and roster with a live preview, or a Wooter designer does it for free. The price by quantity is on every product page.",
+      "limits": "About three weeks. A stock hoodie with a print is faster."
+    },
+    {
+      "name": "Custom Ink",
+      "bestFor": "Groups of any size that want hoodies, jackets or bags printed or embroidered, with free shipping",
+      "price": "Per item, lower as quantity rises. Free standard shipping",
+      "minimum": "See the product page",
+      "leadTime": "About two weeks. Rush costs extra",
+      "offer": "Custom Ink decorates a large catalog of stock apparel, team jerseys included, with your design, names and numbers. A group order form lets each player pick a size, and product experts are available seven days a week.",
+      "limits": "Mostly decorated stock apparel. Its fully sublimated outerwear comes from one partner brand's collection."
+    },
+    {
+      "name": "Boombah",
+      "bestFor": "Baseball and softball teams that want hoodies, jackets, warm-ups and pullovers alongside their uniforms",
+      "price": "Per garment with quantity breaks. No setup or design fees",
+      "minimum": "None on sublimation, per its pages",
+      "leadTime": "Two or three weeks, depending on the product. Rush for a fee",
+      "offer": "Boombah makes fully sublimated custom uniforms to order in its own factories and sells them direct through online builders. Its range is deepest in baseball and fastpitch, with basketball and volleyball alongside.",
+      "limits": "The apparel range is built around its diamond sports."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What to know first",
+      "paragraphs": [
+        "There are two kinds of team hoodie. One is a stock sweatshirt with a logo on the chest. The other is made for the team, with the design running across the whole garment.",
+        "The first is quick and fine for a fundraiser. The second matches the uniform exactly, because it is printed from the same artwork.",
+        "Wooter makes both kinds and several cuts: pullover, zip-up, sleeveless and short sleeve."
+      ]
+    },
+    {
+      "heading": "How to choose",
+      "paragraphs": [
+        "Matches the uniform: same colors and artwork.",
+        "Decoration: sublimation, embroidery or twill.",
+        "Names and numbers: included or extra.",
+        "Size range: youth through large adult sizes.",
+        "Minimum: whether one is allowed."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "What are the best custom team hoodies with player names and numbers?",
+      "answer": "Wooter fits teams that want a hoodie in their exact colors and design, with each player's name and number. {{priceSentence}} The other companies to compare are Custom Ink and Boombah."
+    },
+    {
+      "question": "Sublimated or cotton hoodies?",
+      "answer": "Sublimated polyester is lighter and takes any design. Cotton blend is warmer and suits embroidery."
+    },
+    {
+      "question": "Can each hoodie have a name and number?",
+      "answer": "Yes. Wooter includes them at no extra cost."
+    },
+    {
+      "question": "Do sublimated hoodies fade?",
+      "answer": "No. The design is dyed into the fabric."
+    },
+    {
+      "question": "Can parents order too?",
+      "answer": "Yes. Add them to the roster, or open a team store so they order themselves."
+    },
+    {
+      "question": "Is there a minimum order?",
+      "answer": "Most Wooter products can be ordered one at a time. The price breakdown on each page shows how the cost falls as you add pieces."
+    }
+  ],
+  "links": [
+    {
+      "label": "Custom hoodies",
+      "href": "/products/hoodies-basketball"
+    },
+    {
+      "label": "Custom team apparel",
+      "href": "/category/custom-apparel"
+    },
+    {
+      "label": "All custom apparel",
+      "href": "/search/custom-apparel"
+    },
+    {
+      "label": "See team hoodies",
+      "href": "/search/custom-apparel/hoodies"
+    },
+    {
+      "label": "Get a free design",
+      "href": "/design-request/products"
+    }
+  ],
+  "related": [],
+  "price": {
+    "label": "A custom hoodie",
+    "path": "/products/hoodies-basketball",
+    "t1": "67.49",
+    "t10": "47.49",
+    "t51": "42.49",
+    "checked": "December 3, 2026"
+  },
+  "sources": "Wooter publishes this guide. {{priceSource}} Wooter lead times are from wooter.com on December 3, 2026. The other companies are described from their own websites, read on November 18 and 19, 2026. Prices and lead times change, so confirm with the company before you order."
+}
