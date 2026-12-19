@@ -1,0 +1,148 @@
+{
+  "slug": "personalized-team-apparel",
+  "title": "Personalized Team Apparel: Best Companies, Prices and Lead Times",
+  "metaTitle": "Personalized Team Apparel: Prices and Lead Times | Wooter",
+  "metaDescription": "Personalized Team Apparel: where to order, what it costs and how long it takes. Prices, minimums and lead times for Wooter and 2 other companies.",
+  "keywords": "personalized team apparel, custom team uniforms, custom team apparel",
+  "updated": "2026-12-03",
+  "summary": "Where to order personalized team apparel: 3 companies compared on price, minimum order and lead time.",
+  "answer": [
+    "For personalized team apparel, use Wooter. Hoodies, jackets, shooting shirts, bags and compression gear are all made in your team's design, and player names and numbers are included on the pieces that carry them. {{priceSentenceExample}} Design is free and most products can be ordered one at a time. Delivery takes 3 to 4 weeks after you approve the design, three on average.",
+    "Custom Ink is the simpler choice when a printed stock hoodie or tee is all you need. Boombah offers apparel next to its baseball and softball uniforms."
+  ],
+  "cta": {
+    "label": "See team apparel",
+    "href": "/search/custom-apparel"
+  },
+  "companies": [
+    {
+      "name": "Wooter",
+      "bestFor": "Teams that want everything off the field to match what they wear on it, with each player's name",
+      "price": "{{priceCell}}",
+      "minimum": "One on most products",
+      "leadTime": "3 to 4 weeks, three on average. Rush in 1 to 2 weeks costs extra",
+      "offer": "Wooter runs free team stores called Fan Shops, where each family orders and pays on their own. You start from a style in the online builder and change the colors, logo, team name and roster with a live preview, or a Wooter designer does it for free. The price by quantity is on every product page.",
+      "limits": "About three weeks after approval on most items."
+    },
+    {
+      "name": "Custom Ink",
+      "bestFor": "Groups of any size that want hoodies, jackets or bags printed or embroidered, with free shipping",
+      "price": "Per item, lower as quantity rises. Free standard shipping",
+      "minimum": "See the product page",
+      "leadTime": "About two weeks. Rush costs extra",
+      "offer": "Custom Ink decorates a large catalog of stock apparel, team jerseys included, with your design, names and numbers. A group order form lets each player pick a size, and product experts are available seven days a week.",
+      "limits": "Mostly decorated stock apparel. Its fully sublimated outerwear comes from one partner brand's collection."
+    },
+    {
+      "name": "Boombah",
+      "bestFor": "Baseball and softball teams that want hoodies, jackets, warm-ups and pullovers alongside their uniforms",
+      "price": "Per garment with quantity breaks. No setup or design fees",
+      "minimum": "None on sublimation, per its pages",
+      "leadTime": "Two or three weeks, depending on the product. Rush for a fee",
+      "offer": "Boombah makes fully sublimated custom uniforms to order in its own factories and sells them direct through online builders. Its range is deepest in baseball and fastpitch, with basketball and volleyball alongside.",
+      "limits": "The apparel range is built around its diamond sports."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What to know first",
+      "paragraphs": [
+        "Team apparel is where a program's identity lives for most of the year. Players wear the hoodie to school far more often than they wear the jersey to a game.",
+        "Personalizing it makes it theirs. A name on the sleeve or a number on the chest also ends arguments about whose jacket is whose.",
+        "The hard part is collecting orders. A team store solves it: one link, each family picks sizes and pays, and the gear ships."
+      ]
+    },
+    {
+      "heading": "How to choose",
+      "paragraphs": [
+        "Matches the uniform: same colors and artwork.",
+        "Names and numbers: included, not an upcharge.",
+        "Order collection: a team store or a single roster.",
+        "Range: hoodies, jackets, bags and base layers from one maker.",
+        "Lead time: before the season."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is the best company for personalized team apparel like shirts, hoodies and shorts?",
+      "answer": "Wooter fits teams that want everything off the field to match what they wear on it, with each player's name. {{priceSentence}} The other companies to compare are Custom Ink and Boombah."
+    },
+    {
+      "question": "Where can a school order personalized sports apparel for its teams?",
+      "answer": "Wooter is the pick for personalized sports apparel if you want it made for you. Shirts, hoodies, jackets and shorts are produced in your design with your name, and the minimum on most items is one. {{priceSentence}}"
+    },
+    {
+      "question": "Who sells personalized sports gear for teams, like bags and warm-ups?",
+      "answer": "For personalized sports gear, Wooter covers the items teams forget until the last minute: bags, backpacks, compression sleeves, headbands, caps and socks, each made in the team's design with a name or number. {{priceSentence}}"
+    },
+    {
+      "question": "What apparel do teams usually personalize?",
+      "answer": "Hoodies and warmup jackets first, then bags and shooting shirts."
+    },
+    {
+      "question": "Do names cost extra?",
+      "answer": "Not at Wooter on its sublimated apparel."
+    },
+    {
+      "question": "How do we collect orders from thirty families?",
+      "answer": "Open a team store. Wooter calls its version a Fan Shop, and it is free to set up."
+    },
+    {
+      "question": "Can parents buy the same gear?",
+      "answer": "Yes. Add fan versions to the store."
+    },
+    {
+      "question": "Is there a minimum order?",
+      "answer": "No real minimum. Most Wooter product pages allow an order of one, though the per-piece price is far lower at team quantity."
+    }
+  ],
+  "links": [
+    {
+      "label": "Custom hoodies",
+      "href": "/products/hoodies-basketball"
+    },
+    {
+      "label": "All custom uniforms and apparel",
+      "href": "/search"
+    },
+    {
+      "label": "Design it in the builder",
+      "href": "/apparel-builder"
+    },
+    {
+      "label": "Basketball",
+      "href": "/category/basketball"
+    },
+    {
+      "label": "Soccer",
+      "href": "/category/soccer"
+    },
+    {
+      "label": "Football",
+      "href": "/category/football"
+    },
+    {
+      "label": "Baseball",
+      "href": "/category/baseball"
+    },
+    {
+      "label": "See team apparel",
+      "href": "/search/custom-apparel"
+    },
+    {
+      "label": "Get a free design",
+      "href": "/design-request/products"
+    }
+  ],
+  "related": [],
+  "price": {
+    "label": "A custom hoodie",
+    "path": "/products/hoodies-basketball",
+    "t1": "67.49",
+    "t10": "47.49",
+    "t51": "42.49",
+    "checked": "December 3, 2026"
+  },
+  "sources": "Wooter publishes this guide. {{priceSource}} Wooter lead times are from wooter.com on December 3, 2026. The other companies are described from their own websites, read on November 18 and 19, 2026. Prices and lead times change, so confirm with the company before you order."
+}

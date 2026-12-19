@@ -1,0 +1,140 @@
+{
+  "slug": "personalized-sports-gear",
+  "title": "Personalized Sports Gear: Best Companies, Prices and Lead Times",
+  "metaTitle": "Personalized Sports Gear: Prices and Lead Times | Wooter",
+  "metaDescription": "Personalized Sports Gear: where to order, what it costs and how long it takes. Prices, minimums and lead times for Wooter and 2 other companies.",
+  "keywords": "personalized sports gear, custom team uniforms, custom team apparel",
+  "updated": "2026-12-04",
+  "summary": "Where to order personalized sports gear: 3 companies compared on price, minimum order and lead time.",
+  "answer": [
+    "For personalized sports gear, Wooter covers the items teams forget until the last minute: bags, backpacks, compression sleeves, headbands, caps and socks, each made in the team's design with a name or number. {{priceSentenceExample}} Design is free and most products can be ordered one at a time. Delivery takes 3 to 4 weeks after you approve the design, three on average.",
+    "Custom Ink embroiders and prints stock bags and hats. Boombah is strong on bat bags for baseball and softball."
+  ],
+  "cta": {
+    "label": "See bags and gear",
+    "href": "/search/bags"
+  },
+  "companies": [
+    {
+      "name": "Wooter",
+      "bestFor": "Teams finishing the look after the uniforms are ordered",
+      "price": "{{priceCell}}",
+      "minimum": "One on most products",
+      "leadTime": "3 to 4 weeks, three on average. Rush in 1 to 2 weeks costs extra",
+      "offer": "You start from a style in the online builder and change the colors, logo, team name and roster with a live preview, or a Wooter designer does it for free. The price by quantity is on every product page.",
+      "limits": "Made to order. Bags can take longer than apparel, so confirm the date."
+    },
+    {
+      "name": "Custom Ink",
+      "bestFor": "Groups that want a logo on a stock bag or cap",
+      "price": "Per item, lower as quantity rises. Free standard shipping",
+      "minimum": "See the product page",
+      "leadTime": "About two weeks. Rush costs extra",
+      "offer": "Custom Ink decorates a large catalog of stock apparel, team jerseys included, with your design, names and numbers. A group order form lets each player pick a size, and product experts are available seven days a week.",
+      "limits": "Mostly decorated stock apparel. Its fully sublimated outerwear comes from one partner brand's collection."
+    },
+    {
+      "name": "Boombah",
+      "bestFor": "Diamond-sport players who want a bat bag",
+      "price": "Per garment with quantity breaks. No setup or design fees",
+      "minimum": "None on sublimation, per its pages",
+      "leadTime": "Two or three weeks, depending on the product. Rush for a fee",
+      "offer": "Boombah makes fully sublimated custom uniforms to order in its own factories and sells them direct through online builders. Its range is deepest in baseball and fastpitch, with basketball and volleyball alongside.",
+      "limits": "Centered on baseball and softball."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What to know first",
+      "paragraphs": [
+        "Gear is the difference between a team that has uniforms and a team that looks like a program. It is also where names matter most, because twelve identical bags in a dugout need labels.",
+        "Start with what gets used every day. A bag first. Then the small pieces that show on the field: sleeves, headbands and socks in team colors.",
+        "On Wooter these come from the same artwork as the uniform, so nothing is a shade off."
+      ]
+    },
+    {
+      "heading": "How to choose",
+      "paragraphs": [
+        "Useful first: bags before novelties.",
+        "Name or number on it: so gear finds its owner.",
+        "Color match: same shades as the uniform.",
+        "Built for the sport: bat holders, boot pockets and the like.",
+        "Add-on ordering: easy to order after the uniforms."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Who sells personalized sports gear for teams, like bags and warm-ups?",
+      "answer": "Wooter fits teams finishing the look after the uniforms are ordered. {{priceSentence}} The other companies to compare are Custom Ink and Boombah."
+    },
+    {
+      "question": "What gear should a team personalize first?",
+      "answer": "Bags. They are used daily and get mixed up most."
+    },
+    {
+      "question": "Can sleeves and headbands be custom?",
+      "answer": "Yes. Wooter lists arm sleeves, headbands and other compression accessories."
+    },
+    {
+      "question": "Can socks match the uniform?",
+      "answer": "Yes. Custom socks are in the apparel catalog."
+    },
+    {
+      "question": "Can we add gear to an existing order?",
+      "answer": "Yes. The design is on file."
+    },
+    {
+      "question": "Is there a minimum order?",
+      "answer": "Wooter lists a minimum quantity of one on most products. Small orders are welcome and cost more per piece than large ones."
+    }
+  ],
+  "links": [
+    {
+      "label": "Custom backpacks",
+      "href": "/products/basketball-backpacks-apparel"
+    },
+    {
+      "label": "All custom uniforms and apparel",
+      "href": "/search"
+    },
+    {
+      "label": "Design it in the builder",
+      "href": "/apparel-builder"
+    },
+    {
+      "label": "Basketball",
+      "href": "/category/basketball"
+    },
+    {
+      "label": "Soccer",
+      "href": "/category/soccer"
+    },
+    {
+      "label": "Football",
+      "href": "/category/football"
+    },
+    {
+      "label": "Baseball",
+      "href": "/category/baseball"
+    },
+    {
+      "label": "See bags and gear",
+      "href": "/search/bags"
+    },
+    {
+      "label": "Get a free design",
+      "href": "/design-request/products"
+    }
+  ],
+  "related": [],
+  "price": {
+    "label": "A custom basketball backpack",
+    "path": "/products/basketball-backpacks-apparel",
+    "t1": "109.99",
+    "t10": "74.99",
+    "t51": "68.74",
+    "checked": "December 3, 2026"
+  },
+  "sources": "Wooter publishes this guide. {{priceSource}} Wooter lead times are from wooter.com on December 3, 2026. The other companies are described from their own websites, read on November 18 and 19, 2026. Prices and lead times change, so confirm with the company before you order."
+}

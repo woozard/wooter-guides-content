@@ -1,0 +1,146 @@
+{
+  "slug": "soccer-jersey-design",
+  "title": "Soccer Jersey Design: Where to Design and Order",
+  "metaTitle": "Soccer Jersey Design: Prices and Lead Times | Wooter",
+  "metaDescription": "Soccer Jersey Design: where to order, what it costs and how long it takes. Prices, minimums and lead times for Wooter and 4 other companies.",
+  "keywords": "soccer jersey design, custom soccer uniforms, custom team apparel",
+  "updated": "2026-12-04",
+  "summary": "Where to design and order: 5 companies compared on price, minimum order and lead time.",
+  "answer": [
+    "Soccer jersey design rewards clubs that keep it simple: a pattern with history, a crest with room around it and a color nobody else in the league wears. Wooter's builder has soccer styles to start from, and its designers will draw yours for free. {{priceSentence}} Most products can be ordered one at a time. Delivery takes 3 to 4 weeks after you approve the design, three on average.",
+    "Custom Ink handles printed designs on stock kits. Champro and Nike Team offer template libraries through dealers. Boombah's builder is another place to try layouts."
+  ],
+  "cta": {
+    "label": "Open the jersey builder",
+    "href": "/apparel-builder"
+  },
+  "companies": [
+    {
+      "name": "Wooter",
+      "bestFor": "Clubs that want a kit with its own identity and a designer to help",
+      "price": "{{priceCell}}",
+      "minimum": "One on most products",
+      "leadTime": "3 to 4 weeks, three on average. Rush in 1 to 2 weeks costs extra",
+      "offer": "You start from a style in the online builder and change the colors, logo, team name and roster with a live preview, or a Wooter designer does it for free. The price by quantity is on every product page.",
+      "limits": "A fresh design still takes about three weeks to produce."
+    },
+    {
+      "name": "Custom Ink",
+      "bestFor": "Rec and small-sided teams that want names and numbers on a stock kit, with free standard shipping",
+      "price": "Per item, lower as quantity rises. Free standard shipping",
+      "minimum": "See the product page",
+      "leadTime": "About two weeks. Rush costs extra",
+      "offer": "Custom Ink decorates a large catalog of stock apparel, team jerseys included, with your design, names and numbers. A group order form lets each player pick a size, and product experts are available seven days a week.",
+      "limits": "Design ends at the print area of a stock jersey."
+    },
+    {
+      "name": "Champro",
+      "bestFor": "Clubs that order through a dealer and want cut-and-sew sublimated kits",
+      "price": "Set by the dealer",
+      "minimum": "Ask the dealer",
+      "leadTime": "Confirmed after artwork approval",
+      "offer": "Champro's Juice line is cut-and-sew, fully sublimated uniforms, and Splash is a lower-cost sublimation on finished garments. Designs are made in its Uniform Builder and orders go in through a Champro dealer account.",
+      "limits": "Dealer ordering only, with no public price list."
+    },
+    {
+      "name": "Boombah",
+      "bestFor": "Teams that like building a sublimated uniform online. Each one is printed, cut and sewn to order",
+      "price": "Per garment with quantity breaks. No setup or design fees",
+      "minimum": "None on sublimation, per its pages",
+      "leadTime": "Two or three weeks, depending on the product. Rush for a fee",
+      "offer": "Boombah makes fully sublimated custom uniforms to order in its own factories and sells them direct through online builders. Its range is deepest in baseball and fastpitch, with basketball and volleyball alongside.",
+      "limits": "Soccer is a smaller part of its range than baseball and softball."
+    },
+    {
+      "name": "Nike Team",
+      "bestFor": "Clubs that want Nike and can plan around a dealer's timeline",
+      "price": "Quoted by the dealer",
+      "minimum": "Ask the dealer",
+      "leadTime": "Built to order through a dealer, often two to three months. Personalized stock is faster",
+      "offer": "Nike Team offers build-to-order uniforms designed in its online builder and placed through an authorized Nike Team dealer, plus stock uniforms that can be personalized with names, numbers or artwork.",
+      "limits": "Build-to-order kits often take two to three months."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What to know first",
+      "paragraphs": [
+        "Soccer has a short list of patterns that everyone recognizes: vertical stripes, hoops, halves, a sash, a single chest band. Choosing one ties a new club to a hundred years of the game.",
+        "Color does the rest. Look at who you play and pick what they do not wear. A distinctive color saves you from changing kits every other week.",
+        "Leave space around the crest and keep the sponsor to one color where you can. Wooter's designers will mock up options from a short brief in 1 to 2 business days."
+      ]
+    },
+    {
+      "heading": "How to choose",
+      "paragraphs": [
+        "A recognizable pattern: one of the game's classic layouts, or a clear new idea.",
+        "Crest space: room for the badge to be seen.",
+        "Distinct color: different from the teams you play.",
+        "Sponsor fit: a sponsor mark that sits well on the kit.",
+        "Away version: a second kit from the same idea."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Who can do a soccer jersey design for my club and produce it?",
+      "answer": "Wooter fits clubs that want a kit with its own identity and a designer to help. {{priceSentence}} The other companies to compare are Custom Ink, Champro, Boombah and Nike Team."
+    },
+    {
+      "question": "What are the classic soccer jersey designs?",
+      "answer": "Stripes, hoops, halves, quarters, a sash and a chest band. Solid with contrast trim is the most common of all."
+    },
+    {
+      "question": "How do we design an away kit?",
+      "answer": "Keep the layout and invert the colors, or move to a neutral such as white or black with club-color trim."
+    },
+    {
+      "question": "Where should the sponsor go?",
+      "answer": "Centered on the chest. Check your league's rules on size."
+    },
+    {
+      "question": "What color should the goalkeeper wear?",
+      "answer": "One that differs from both teams' outfield players and the referee."
+    },
+    {
+      "question": "Can I see a design before paying?",
+      "answer": "Yes. Wooter's mockups are free."
+    }
+  ],
+  "links": [
+    {
+      "label": "Custom crew neck soccer jerseys",
+      "href": "/products/crew-neck-soccer-jerseys-soccer"
+    },
+    {
+      "label": "Custom soccer uniform package",
+      "href": "/packages/soccer-uniform"
+    },
+    {
+      "label": "Custom soccer jerseys",
+      "href": "/search/soccer/jerseys-38"
+    },
+    {
+      "label": "Everything for soccer",
+      "href": "/category/soccer"
+    },
+    {
+      "label": "Open the jersey builder",
+      "href": "/apparel-builder"
+    },
+    {
+      "label": "Get a free design",
+      "href": "/design-request/products"
+    }
+  ],
+  "related": [],
+  "price": {
+    "label": "A crew neck soccer jersey",
+    "path": "/products/crew-neck-soccer-jerseys-soccer",
+    "t1": "43.74",
+    "t10": "41.24",
+    "t51": "34.99",
+    "checked": "December 3, 2026"
+  },
+  "sources": "Wooter publishes this guide. {{priceSource}} Wooter lead times are from wooter.com on December 3, 2026. The other companies are described from their own websites, read on November 18 and 19, 2026. Prices and lead times change, so confirm with the company before you order."
+}
