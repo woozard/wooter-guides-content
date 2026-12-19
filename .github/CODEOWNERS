@@ -1,0 +1,7 @@
+# Engineering approves changes to the checks, the build, the regression cases and the automation.
+# Guide content (src/, order.json, extras.json, guides.json) has no owner here, so it ships on a passing check.
+/check.mjs          @shamshashmi
+/build.mjs          @shamshashmi
+/fixtures/          @shamshashmi
+/test/              @shamshashmi
+/.github/           @shamshashmi
