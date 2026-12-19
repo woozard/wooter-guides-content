@@ -1,0 +1,144 @@
+{
+  "slug": "what-a-team-uniform-package-includes",
+  "title": "What Should a Team Uniform Package Include?",
+  "metaTitle": "What Should a Team Uniform Package Include? | Wooter",
+  "metaDescription": "What a team uniform package should include by sport, which add-ons teams forget, the questions to ask before paying and what packages cost.",
+  "keywords": "team uniform package, what is included in a uniform package, uniform package cost, basketball uniform package, baseball uniform package",
+  "updated": "2026-12-15",
+  "summary": "What belongs in a uniform package for each sport, and what to check before you compare prices.",
+  "answer": [
+    "A team uniform package should include a jersey and matching bottoms for every player, with the team name, player name and number already in the price. That is the base. Depending on the sport, a full package adds socks, a hat or a warmup. Before you compare prices, check that design, names, numbers and shipping are counted in each quote, because those are the items that get added later.",
+    "At Wooter a package is a jersey and bottoms from one design. {{priceSentence}} Design is free, names and numbers are part of the print, and socks, warmups and bags can be added in the same artwork."
+  ],
+  "cta": {
+    "label": "See the basketball uniform package",
+    "href": "/packages/basketball-uniform"
+  },
+  "companies": [],
+  "sections": [
+    {
+      "heading": "What a package includes, by sport",
+      "paragraphs": [],
+      "table": {
+        "head": [
+          "Sport",
+          "Base package",
+          "Common add-ons"
+        ],
+        "rows": [
+          [
+            "Basketball",
+            "Jersey and shorts",
+            "Shooting shirt, warmup jacket, backpack"
+          ],
+          [
+            "Baseball and softball",
+            "Jersey and pants",
+            "Hat, socks, bat bag"
+          ],
+          [
+            "Soccer",
+            "Jersey and shorts",
+            "Socks, goalkeeper kit, warmup"
+          ],
+          [
+            "Football",
+            "Game jersey",
+            "Practice jersey, compression shirt"
+          ],
+          [
+            "Flag football and 7v7",
+            "Jersey and shorts",
+            "Hoodie, bag"
+          ],
+          [
+            "Lacrosse",
+            "Jersey and shorts or skort",
+            "Reversible pinnie"
+          ],
+          [
+            "Track",
+            "Top and shorts",
+            "Track jacket and pants"
+          ],
+          [
+            "Volleyball",
+            "Jersey and shorts",
+            "Libero jersey, backpack"
+          ],
+          [
+            "Cheer",
+            "Top and skirt",
+            "Warmup jacket"
+          ]
+        ],
+        "note": "Add-ons are examples. Every piece is also sold on its own."
+      }
+    },
+    {
+      "heading": "Questions to ask before you pay",
+      "paragraphs": [],
+      "items": [
+        "Is design included?",
+        "Are names and numbers included, or priced by the letter?",
+        "Is there a minimum, and what does one extra uniform cost in October?",
+        "What is the price at my roster size, not at 100?",
+        "When does it arrive if I approve the design today?"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "What should a team uniform package include?",
+      "answer": "A jersey and matching bottoms for each player, with team name, player name and number in the price. Socks, hats and warmups are add-ons in most sports."
+    },
+    {
+      "question": "How much does a uniform package cost?",
+      "answer": "{{priceSentence}} A baseball uniform package is $101.99 for one and $84.99 each at 51 to 100."
+    },
+    {
+      "question": "Are socks included?",
+      "answer": "Usually not. Socks are an add-on at most companies, Wooter included."
+    },
+    {
+      "question": "Can I buy only the jersey?",
+      "answer": "Yes. Every piece in a Wooter package is also sold on its own."
+    },
+    {
+      "question": "Do packages come in youth sizes?",
+      "answer": "Yes. Youth and adult sizes come from the same design."
+    }
+  ],
+  "links": [
+    {
+      "label": "Basketball uniform packages",
+      "href": "/guides/basketball-uniform-packages"
+    },
+    {
+      "label": "Baseball uniform packages",
+      "href": "/guides/baseball-uniform-packages"
+    },
+    {
+      "label": "How to measure players",
+      "href": "/guides/how-to-measure-for-team-uniforms"
+    },
+    {
+      "label": "How long custom uniforms take",
+      "href": "/guides/how-long-do-custom-uniforms-take"
+    },
+    {
+      "label": "Get a free design",
+      "href": "/design-request/products"
+    }
+  ],
+  "related": [],
+  "price": {
+    "label": "A basketball uniform package",
+    "path": "/packages/basketball-uniform",
+    "t1": "89.98",
+    "t10": "85.48",
+    "t51": "74.23",
+    "checked": "December 15, 2026"
+  },
+  "sources": "Wooter publishes this guide. {{priceSource}} Wooter product details and lead times are from wooter.com on December 15, 2026. Prices and lead times change, so confirm before you order."
+}

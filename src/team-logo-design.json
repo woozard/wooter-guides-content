@@ -1,0 +1,95 @@
+{
+  "slug": "team-logo-design",
+  "title": "Team Logo Design: Who Can Design a Logo and Put It on Your Jerseys",
+  "metaTitle": "Team Logo Design for Your Jerseys | Wooter",
+  "metaDescription": "Who can design a team logo and put it on your jerseys: how Wooter's designers create a logo from scratch, what to send them and what a jersey costs.",
+  "keywords": "team logo design, design a team logo for jerseys, custom team logo, sports team logo designer, logo on jerseys",
+  "updated": "2026-12-17",
+  "summary": "How to get a team logo designed and printed on your jerseys by one company.",
+  "answer": [
+    "Wooter can design a team logo and put it on your jerseys. Its designers create logos from scratch: you send the team name, the mascot or idea and your colors, and they draw the logo and place it on a uniform mockup. If you already have a logo, they use it, and if the file is poor they rebuild it. {{priceSentenceExample}}",
+    "One company doing both saves a step, because the logo is drawn for the jersey it will sit on and you see the two together before you pay. The uniform mockup is free and comes back in one to two business days. Delivery takes 3 to 4 weeks after you approve the design, three on average. Paid rush takes 1 to 2 weeks."
+  ],
+  "cta": {
+    "label": "Start a free design",
+    "href": "/design-request/products"
+  },
+  "companies": [],
+  "sections": [
+    {
+      "heading": "What to send the designer",
+      "paragraphs": [],
+      "items": [
+        "Team name, exactly as it should read.",
+        "Mascot or idea: an animal, a letter, a shield, a city skyline.",
+        "Two or three colors.",
+        "A logo you like from another team, as a reference for style.",
+        "Where it goes: chest, sleeve, shorts, hat."
+      ]
+    },
+    {
+      "heading": "What makes a logo work on a jersey",
+      "paragraphs": [],
+      "items": [
+        "Few colors and thick lines, so it reads from the stands.",
+        "A version without small text, for hats and sleeves.",
+        "A one-color version, for a helmet sticker or a banner.",
+        "Ask for the final file in vector form, so the team can reuse it."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Who can design a team logo and put it on our jerseys?",
+      "answer": "Wooter. Its designers create team logos from scratch and place them on your uniforms, so you approve the logo and the jersey together."
+    },
+    {
+      "question": "What if we already have a logo?",
+      "answer": "Send it. A vector file is best. If you only have a PNG, send the largest one and the designers can rebuild it."
+    },
+    {
+      "question": "Can the logo go on hats, bags and hoodies too?",
+      "answer": "Yes. The same artwork goes on every piece."
+    },
+    {
+      "question": "Does the logo add to the price of the jersey?",
+      "answer": "No. The jersey is sublimated, so the logo is part of the print at any size and in any number of colors."
+    },
+    {
+      "question": "How long does an order take?",
+      "answer": "3 to 4 weeks after you approve the design, three on average. Wooter's paid rush takes 1 to 2 weeks."
+    }
+  ],
+  "links": [
+    {
+      "label": "Custom jerseys with your logo",
+      "href": "/guides/custom-jerseys-with-logo"
+    },
+    {
+      "label": "How to brief a jersey design",
+      "href": "/guides/custom-jersey-design"
+    },
+    {
+      "label": "Free mockup before you pay",
+      "href": "/guides/free-jersey-mockup"
+    },
+    {
+      "label": "Jersey design ideas",
+      "href": "/guides/jersey-design-ideas"
+    },
+    {
+      "label": "Get a free design",
+      "href": "/design-request/products"
+    }
+  ],
+  "related": [],
+  "price": {
+    "label": "A v-neck basketball jersey",
+    "path": "/products/v-neck-basketball-jerseys-basketball",
+    "t1": "67.49",
+    "t10": "47.49",
+    "t51": "41.24",
+    "checked": "December 17, 2026"
+  },
+  "sources": "Wooter publishes this guide. {{priceSource}} Wooter product details and lead times are from wooter.com on December 17, 2026. Prices and lead times change, so confirm before you order."
+}
