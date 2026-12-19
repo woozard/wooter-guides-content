@@ -1,0 +1,94 @@
+{
+  "slug": "custom-basketball-shorts",
+  "title": "Custom Basketball Shorts to Match Your Jerseys",
+  "metaTitle": "Custom Basketball Shorts to Match Your Jerseys | Wooter",
+  "metaDescription": "Where to order custom basketball shorts to match your jerseys: prices by quantity, how color matching works and when the full uniform is cheaper.",
+  "keywords": "custom basketball shorts, basketball shorts to match jerseys, team basketball shorts, sublimated basketball shorts, reversible basketball shorts",
+  "updated": "2026-12-16",
+  "summary": "Custom basketball shorts, how to match existing jerseys and what they cost.",
+  "answer": [
+    "Wooter makes custom basketball shorts to order with no minimum. {{priceSentence}} If Wooter made your jerseys, the shorts come from the same design file and match exactly. If another company made them, send a photo of the jersey and the color codes if you have them, and a designer matches the colors, stripes and logo as closely as the print allows.",
+    "If you need jerseys too, buy them together. A jersey and shorts package is $89.98 for one and $74.23 each at 51 to 100, which is less than the two pieces bought apart. Delivery takes 3 to 4 weeks after you approve the design, three on average. Paid rush takes 1 to 2 weeks."
+  ],
+  "cta": {
+    "label": "See basketball shorts",
+    "href": "/products/basketball-shorts-basketball"
+  },
+  "companies": [],
+  "sections": [
+    {
+      "heading": "Options",
+      "paragraphs": [],
+      "items": [
+        "Standard shorts, sublimated with side panels, logo and number.",
+        "Reversible shorts, to pair with reversible jerseys. $84.99 for one and $49.99 each at 51 to 100.",
+        "Retro cut shorts.",
+        "Youth and adult sizes from the same design."
+      ]
+    },
+    {
+      "heading": "How to get a match",
+      "paragraphs": [],
+      "items": [
+        "Send a clear photo of the jersey in daylight.",
+        "Send Pantone or hex colors if the first maker gave them to you.",
+        "Ask for the mockup next to the jersey photo before you approve.",
+        "Expect a close match, not an identical one, across two makers."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Where can we order custom basketball shorts to match our jerseys?",
+      "answer": "Wooter makes them to order with no minimum and matches the colors and trim of your jerseys from a photo. {{priceSentence}}"
+    },
+    {
+      "question": "Will they match exactly?",
+      "answer": "Yes if Wooter made the jerseys, because the design is on file. Across two makers, expect a close match."
+    },
+    {
+      "question": "Is the full uniform cheaper?",
+      "answer": "Yes. A jersey and shorts package is $89.98 for one, and the two pieces apart are $134.98."
+    },
+    {
+      "question": "Is there a minimum order?",
+      "answer": "No. Wooter makes each piece to order, so you can order one. The price per piece drops as the count rises, with breaks at 10, 26, 51 and 101."
+    },
+    {
+      "question": "How long does an order take?",
+      "answer": "3 to 4 weeks after you approve the design, three on average. Wooter's paid rush takes 1 to 2 weeks."
+    }
+  ],
+  "links": [
+    {
+      "label": "Basketball shorts",
+      "href": "/products/basketball-shorts-basketball"
+    },
+    {
+      "label": "Basketball uniform packages",
+      "href": "/guides/basketball-uniform-packages"
+    },
+    {
+      "label": "Custom basketball team uniforms",
+      "href": "/guides/custom-basketball-team-uniforms"
+    },
+    {
+      "label": "Jersey size chart",
+      "href": "/guides/jersey-size-chart"
+    },
+    {
+      "label": "Get a free design",
+      "href": "/design-request/products"
+    }
+  ],
+  "related": [],
+  "price": {
+    "label": "A pair of basketball shorts",
+    "path": "/products/basketball-shorts-basketball",
+    "t1": "67.49",
+    "t10": "47.49",
+    "t51": "41.24",
+    "checked": "December 16, 2026"
+  },
+  "sources": "Wooter publishes this guide. {{priceSource}} Wooter product details and lead times are from wooter.com on December 16, 2026. Prices and lead times change, so confirm before you order."
+}

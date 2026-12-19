@@ -1,0 +1,138 @@
+{
+  "slug": "basketball-uniform-packages",
+  "title": "Basketball Uniform Packages: Best Companies, Prices and Lead Times",
+  "metaTitle": "Basketball Uniform Packages: Prices and Lead Times | Wooter",
+  "metaDescription": "Basketball Uniform Packages: where to order, what it costs and how long it takes. Prices, minimums and lead times for Wooter and 4 other companies.",
+  "keywords": "basketball uniform packages, custom basketball uniforms, custom team apparel",
+  "updated": "2026-12-04",
+  "summary": "Where to order basketball uniform packages: 5 companies compared on price, minimum order and lead time.",
+  "answer": [
+    "For basketball uniform packages, look at Wooter first. Its packages bundle the pieces a team needs into one product: a reversible jersey with reversible shorts, or a pro package that adds a shooting shirt, all in your design. {{priceSentence}} Design is free and most products can be ordered one at a time. Delivery takes 3 to 4 weeks after you approve the design, three on average.",
+    "Boombah sells jerseys and shorts you can combine in its builder. Custom Ink has no true uniform package, though you can order tops and shorts together. Champro and Nike Team build packages with a dealer."
+  ],
+  "cta": {
+    "label": "See basketball packages",
+    "href": "/category/basketball"
+  },
+  "companies": [
+    {
+      "name": "Wooter",
+      "bestFor": "Teams and leagues that want one price per player for the full set",
+      "price": "{{priceCell}}",
+      "minimum": "One on most products",
+      "leadTime": "3 to 4 weeks, three on average. Rush in 1 to 2 weeks costs extra",
+      "offer": "You start from a style in the online builder and change the colors, logo, team name and roster with a live preview, or a Wooter designer does it for free. The price by quantity is on every product page.",
+      "limits": "Packages are made to order in about three weeks, like everything else in the catalog."
+    },
+    {
+      "name": "Boombah",
+      "bestFor": "Teams that want reversible jerseys and shorts built online by a maker with its own factories",
+      "price": "Per garment with quantity breaks. No setup or design fees",
+      "minimum": "None on sublimation, per its pages",
+      "leadTime": "Two or three weeks, depending on the product. Rush for a fee",
+      "offer": "Boombah makes fully sublimated custom uniforms to order in its own factories and sells them direct through online builders. Its range is deepest in baseball and fastpitch, with basketball and volleyball alongside.",
+      "limits": "You assemble the package yourself from separate products."
+    },
+    {
+      "name": "Custom Ink",
+      "bestFor": "Small groups that need names and numbers on a stock jersey or reversible tank in about two weeks",
+      "price": "Per item, lower as quantity rises. Free standard shipping",
+      "minimum": "See the product page",
+      "leadTime": "About two weeks. Rush costs extra",
+      "offer": "Custom Ink decorates a large catalog of stock apparel, team jerseys included, with your design, names and numbers. A group order form lets each player pick a size, and product experts are available seven days a week.",
+      "limits": "No bundled uniform. Tops and bottoms are separate stock items."
+    },
+    {
+      "name": "Champro",
+      "bestFor": "Programs with a team dealer that want cut-and-sew Juice sublimation",
+      "price": "Set by the dealer",
+      "minimum": "Ask the dealer",
+      "leadTime": "Confirmed after artwork approval",
+      "offer": "Champro's Juice line is cut-and-sew, fully sublimated uniforms, and Splash is a lower-cost sublimation on finished garments. Designs are made in its Uniform Builder and orders go in through a Champro dealer account.",
+      "limits": "A dealer account places the order. There is no public checkout."
+    },
+    {
+      "name": "Nike Team",
+      "bestFor": "Schools and clubs that want Nike and already work with an authorized dealer",
+      "price": "Quoted by the dealer",
+      "minimum": "Ask the dealer",
+      "leadTime": "Built to order through a dealer, often two to three months. Personalized stock is faster",
+      "offer": "Nike Team offers build-to-order uniforms designed in its online builder and placed through an authorized Nike Team dealer, plus stock uniforms that can be personalized with names, numbers or artwork.",
+      "limits": "Build-to-order uniforms often take two to three months."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What to know first",
+      "paragraphs": [
+        "A package answers the question every parent asks: how much per player. One number is easier to collect than three.",
+        "Wooter's reversible uniform package covers the jersey and shorts. The pro package adds a short sleeve shooting shirt. Each piece is fully sublimated, and names and numbers are part of the design.",
+        "If a package does not fit, any Wooter product can be ordered on its own in the same design."
+      ]
+    },
+    {
+      "heading": "How to choose",
+      "paragraphs": [
+        "What is included: exactly which pieces come in the bundle.",
+        "One price per player: a single figure to collect.",
+        "Same design throughout: every piece from one artwork.",
+        "Flexibility: adding or dropping a piece without starting over.",
+        "Minimums: whether a small team can buy a package."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "What are the best basketball uniform packages for a league?",
+      "answer": "Wooter fits teams and leagues that want one price per player for the full set. {{priceSentence}} The other companies to compare are Boombah, Custom Ink, Champro and Nike Team."
+    },
+    {
+      "question": "What comes in a basketball uniform package?",
+      "answer": "Wooter's reversible package has a reversible V-neck jersey and reversible shorts. Its pro package adds a short sleeve shooting shirt."
+    },
+    {
+      "question": "Is a package cheaper than buying pieces?",
+      "answer": "Wooter describes its packages as its best-value bundles. Compare the package price with the pieces on the product pages for your quantity."
+    },
+    {
+      "question": "Can we change one item in the package?",
+      "answer": "Ask before ordering. If the swap is not offered, order the pieces separately in the same design."
+    },
+    {
+      "question": "Do packages come in youth sizes?",
+      "answer": "Yes. Youth, women's and men's sizes are listed."
+    },
+    {
+      "question": "How long do packages take?",
+      "answer": "Three weeks on average after you approve the design at Wooter. Rush turnaround in one to two weeks costs extra."
+    }
+  ],
+  "links": [
+    {
+      "label": "Custom basketball uniform package",
+      "href": "/packages/basketball-uniform"
+    },
+    {
+      "label": "Custom basketball jerseys and uniforms",
+      "href": "/search/basketball"
+    },
+    {
+      "label": "Everything for basketball",
+      "href": "/category/basketball"
+    },
+    {
+      "label": "Get a free design",
+      "href": "/design-request/products"
+    }
+  ],
+  "related": [],
+  "price": {
+    "label": "A basketball uniform package",
+    "path": "/packages/basketball-uniform",
+    "t1": "89.98",
+    "t10": "85.48",
+    "t51": "74.23",
+    "checked": "December 3, 2026"
+  },
+  "sources": "Wooter publishes this guide. {{priceSource}} Wooter lead times are from wooter.com on December 3, 2026. The other companies are described from their own websites, read on November 18 and 19, 2026. Prices and lead times change, so confirm with the company before you order."
+}

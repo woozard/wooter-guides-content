@@ -1,0 +1,100 @@
+{
+  "slug": "cost-to-start-a-youth-basketball-league",
+  "title": "What Does It Cost to Start a Youth Basketball League?",
+  "metaTitle": "What Does It Cost to Start a Youth Basketball League?",
+  "metaDescription": "What it costs to start a youth basketball league: the six budget lines, what uniforms cost per player at each league size and how sponsors cover them.",
+  "keywords": "cost to start a youth basketball league, youth basketball league budget, league uniforms cost, start a basketball league, basketball league jerseys",
+  "updated": "2026-12-15",
+  "summary": "The budget lines for a new youth basketball league, with real numbers for uniforms.",
+  "answer": [
+    "The cost to start a youth basketball league comes down to six lines: gym time, referees, insurance, uniforms, equipment and admin. Gym rental and referees are usually the largest and vary most by city, so get those two quotes first. Uniforms are the easiest line to pin down because the price is published. {{priceSentence}} At 101 to 250 jerseys the price is $37.49 each, so a league of 200 players spends about $7,500 on jerseys. The league's total count sets the price, even with a color per team.",
+    "Add the lines, divide by the number of players and you have the registration fee before any cushion for scholarships and no-shows. Sponsors can take the uniform line off the budget: a local business pays for one team's jerseys and gets its logo on them."
+  ],
+  "cta": {
+    "label": "See basketball jerseys",
+    "href": "/category/basketball"
+  },
+  "companies": [],
+  "sections": [
+    {
+      "heading": "The budget, line by line",
+      "paragraphs": [],
+      "items": [
+        "Gym time: hours per week times weeks, at the facility's hourly rate. Ask schools, churches and rec centers.",
+        "Referees: games per week times the fee per game.",
+        "Insurance: liability and player accident coverage. Most facilities ask for proof.",
+        "Uniforms: one jersey per player, or a reversible so one jersey covers home and away.",
+        "Equipment: balls, a scoreboard or scoring app, first aid kits.",
+        "Admin: registration software, a website, coach background checks, trophies."
+      ]
+    },
+    {
+      "heading": "Ways to lower the cost",
+      "paragraphs": [],
+      "items": [
+        "Reversible jerseys: one jersey per player works for every matchup. $84.99 for one and $49.99 each at 51 to 100.",
+        "Team sponsors: one business per team, logo on the jersey. The logo adds nothing to the price.",
+        "A team store: parents buy extra gear and the league earns a commission.",
+        "Wooter's sponsorship program: approved organizations get $250 to $10,000 off apparel. It is a partial subsidy, not free uniforms."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "What does it cost to start a youth basketball league?",
+      "answer": "It depends on gym and referee rates in your city, which are the two largest lines. Uniforms are predictable: about $37 to $47 per jersey for a league of 20 to 250 players at Wooter's published prices."
+    },
+    {
+      "question": "How much do uniforms cost for a league?",
+      "answer": "{{priceSentence}} At 101 to 250 jerseys the price is $37.49 each."
+    },
+    {
+      "question": "How do leagues pay for uniforms?",
+      "answer": "From registration fees, from a sponsor on each team, or by having parents order through a team store."
+    },
+    {
+      "question": "Do I need insurance?",
+      "answer": "Most facilities require it. Ask the gym what coverage and limits it wants before you sign."
+    },
+    {
+      "question": "When should a new league order uniforms?",
+      "answer": "About six weeks before opening day, once registration closes and teams are set."
+    }
+  ],
+  "links": [
+    {
+      "label": "Basketball league jerseys",
+      "href": "/guides/basketball-league-jerseys"
+    },
+    {
+      "label": "Reversible basketball jerseys",
+      "href": "/guides/reversible-basketball-jerseys"
+    },
+    {
+      "label": "Wholesale basketball uniforms",
+      "href": "/guides/wholesale-basketball-uniforms"
+    },
+    {
+      "label": "How to get jersey sponsors",
+      "href": "/guides/how-to-get-jersey-sponsors"
+    },
+    {
+      "label": "Apply for a Wooter sponsorship",
+      "href": "/uniform-sponsorship"
+    },
+    {
+      "label": "Get a free design",
+      "href": "/design-request/products"
+    }
+  ],
+  "related": [],
+  "price": {
+    "label": "A v-neck basketball jersey",
+    "path": "/products/v-neck-basketball-jerseys-basketball",
+    "t1": "67.49",
+    "t10": "47.49",
+    "t51": "41.24",
+    "checked": "December 15, 2026"
+  },
+  "sources": "Wooter publishes this guide. {{priceSource}} Wooter product details and lead times are from wooter.com on December 15, 2026. Prices and lead times change, so confirm before you order."
+}

@@ -1,0 +1,128 @@
+{
+  "slug": "7v7-uniforms",
+  "title": "7v7 Uniforms: Best Companies, Prices and Lead Times",
+  "metaTitle": "7v7 Uniforms: Prices, Minimums and Lead Times | Wooter",
+  "metaDescription": "7v7 Uniforms: where to order, what it costs and how long it takes. Prices, minimums and lead times for Wooter and 2 other companies.",
+  "keywords": "7v7 uniforms, custom team uniforms, custom team apparel",
+  "updated": "2026-12-03",
+  "summary": "Where to order 7v7 uniforms: 3 companies compared on price, minimum order and lead time.",
+  "answer": [
+    "The best 7v7 uniforms come from Wooter. It treats 7v7 as its own line, with jerseys, shorts, compression and accessories built for tournament weekends, and every piece takes your team's design. {{priceSentence}} Design is free and most products can be ordered one at a time. Delivery takes 3 to 4 weeks after you approve the design, three on average.",
+    "Champro makes a sublimated 7v7 jersey sold through dealers. Custom Ink covers printed and stock sublimated football jerseys."
+  ],
+  "cta": {
+    "label": "See 7v7 uniforms",
+    "href": "/search/7v7-football"
+  },
+  "companies": [
+    {
+      "name": "Wooter",
+      "bestFor": "7v7 clubs and high school skill groups that want a tournament look: jersey, shorts and compression",
+      "price": "{{priceCell}}",
+      "minimum": "One on most products",
+      "leadTime": "3 to 4 weeks, three on average. Rush in 1 to 2 weeks costs extra",
+      "offer": "The 7v7 line includes hooded compression shirts and packages that bundle several pieces. You start from a style in the online builder and change the colors, logo, team name and roster with a live preview, or a Wooter designer does it for free. The price by quantity is on every product page.",
+      "limits": "About three weeks after approval. Order well ahead of the first tournament."
+    },
+    {
+      "name": "Champro",
+      "bestFor": "Teams with a dealer that want a Juice sublimated 7v7 jersey",
+      "price": "Set by the dealer",
+      "minimum": "Ask the dealer",
+      "leadTime": "Confirmed after artwork approval",
+      "offer": "Champro's Juice line is cut-and-sew, fully sublimated uniforms, and Splash is a lower-cost sublimation on finished garments. Designs are made in its Uniform Builder and orders go in through a Champro dealer account.",
+      "limits": "Ordered through a dealer, with no public checkout."
+    },
+    {
+      "name": "Custom Ink",
+      "bestFor": "Rec leagues that want flag jerseys with names and numbers and free shipping. Its page lists flag jerseys from around $40 a piece at volume",
+      "price": "Per item, lower as quantity rises. Free standard shipping",
+      "minimum": "See the product page",
+      "leadTime": "About two weeks. Rush costs extra",
+      "offer": "Custom Ink decorates a large catalog of stock apparel, team jerseys included, with your design, names and numbers. A group order form lets each player pick a size, and product experts are available seven days a week.",
+      "limits": "Styles come from stock and partner-brand catalogs, not a pattern drawn for your team."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What to know first",
+      "paragraphs": [
+        "7v7 is football without linemen or pads: seven a side, all passing. Tournaments are played in heat, on turf, with games back to back, so heavy tops are miserable by the third game.",
+        "The uniform that works is light and close-fitting. A breathable jersey, shorts and a compression layer underneath.",
+        "It is also a branding sport. Teams are judged on how they look, and sublimation lets a club run bold art across every piece."
+      ]
+    },
+    {
+      "heading": "How to choose",
+      "paragraphs": [
+        "Built for heat: light, breathable fabric.",
+        "The full look: jersey, shorts and compression.",
+        "Bold design: art across the whole garment.",
+        "More than one set: a second uniform for long weekends.",
+        "Lead time: delivered before the first tournament."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "What are the best 7v7 uniforms?",
+      "answer": "Wooter fits 7v7 clubs and high school skill groups that want a tournament look: jersey, shorts and compression. {{priceSentence}} The other companies to compare are Champro and Custom Ink."
+    },
+    {
+      "question": "What is a 7v7 uniform?",
+      "answer": "A lightweight jersey and shorts worn without pads, often with compression underneath."
+    },
+    {
+      "question": "How is 7v7 different from flag football?",
+      "answer": "They overlap, and many youth leagues play 7v7 with flags. Competitive 7v7 is a passing format used as offseason work for skill players."
+    },
+    {
+      "question": "How many uniforms does a 7v7 team need?",
+      "answer": "Two sets is common for multi-day tournaments."
+    },
+    {
+      "question": "Can we get matching compression and sleeves?",
+      "answer": "Yes. Wooter lists compression and accessories within its 7v7 line."
+    },
+    {
+      "question": "Is there a minimum order?",
+      "answer": "One on most items. Wooter's product pages list a minimum quantity of one, and the price per piece drops as the order grows."
+    }
+  ],
+  "links": [
+    {
+      "label": "Flag football 7v7 Pro package",
+      "href": "/packages/flag-football-7v7-pro-package"
+    },
+    {
+      "label": "Custom flag football uniform package",
+      "href": "/packages/flag-football-uniform"
+    },
+    {
+      "label": "Flag football jerseys and shorts",
+      "href": "/search/flag-football"
+    },
+    {
+      "label": "Everything for flag football",
+      "href": "/category/flag-football"
+    },
+    {
+      "label": "See 7v7 uniforms",
+      "href": "/search/7v7-football"
+    },
+    {
+      "label": "Get a free design",
+      "href": "/design-request/products"
+    }
+  ],
+  "related": [],
+  "price": {
+    "label": "The 7v7 Pro package",
+    "path": "/packages/flag-football-7v7-pro-package",
+    "t1": "139.99",
+    "t10": "139.99",
+    "t51": "139.99",
+    "checked": "December 3, 2026"
+  },
+  "sources": "Wooter publishes this guide. {{priceSource}} Wooter lead times are from wooter.com on December 3, 2026. The other companies are described from their own websites, read on November 18 and 19, 2026. Prices and lead times change, so confirm with the company before you order."
+}

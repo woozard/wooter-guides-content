@@ -1,0 +1,93 @@
+{
+  "slug": "custom-archery-jerseys",
+  "title": "Custom Archery Jerseys and Team Shirts for Clubs",
+  "metaTitle": "Custom Archery Jerseys and Team Shirts for Clubs | Wooter",
+  "metaDescription": "Where an archery club can order custom team jerseys: quarter zip shirts, T-shirts and polos with prices by quantity, no minimum and lead times.",
+  "keywords": "custom archery jerseys, archery team shirts, archery club apparel, custom archery shirts, tournament archery jerseys",
+  "updated": "2026-12-15",
+  "summary": "Custom jerseys and shirts for archery clubs, from one piece up.",
+  "answer": [
+    "An archery club can order custom team jerseys from Wooter, made to order with no minimum. {{priceSentence}} A sublimated crew neck T-shirt is $51.24 for one and $31.24 each at 51 to 100, and polos come in the same design. Names, sponsor logos and club colors are dyed into the fabric.",
+    "Design is free. A Wooter designer sends a mockup in one to two business days, or you build it yourself in the online builder. Delivery takes 3 to 4 weeks after you approve the design, three on average. Paid rush takes 1 to 2 weeks."
+  ],
+  "cta": {
+    "label": "See archery shirts",
+    "href": "/category/archery"
+  },
+  "companies": [],
+  "sections": [
+    {
+      "heading": "What archery clubs order",
+      "paragraphs": [],
+      "items": [
+        "Quarter zip shirt: the tournament look, with room for sponsor logos.",
+        "Crew neck T-shirt: the lower-cost choice for youth programs and league nights.",
+        "Polo: for coaches and officials."
+      ]
+    },
+    {
+      "heading": "How to choose",
+      "paragraphs": [],
+      "items": [
+        "Fit: nothing loose on the bow arm. Pick the closer fit when between sizes.",
+        "Sponsors: any number of logos at the same price.",
+        "Youth programs: with no minimum, order as kids sign up.",
+        "Names: add the archer's name on the back for tournaments."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Where can an archery club order custom team jerseys?",
+      "answer": "Wooter makes them to order with no minimum. {{priceSentence}} Design is free."
+    },
+    {
+      "question": "How much do custom archery jerseys cost?",
+      "answer": "{{priceSentence}} A crew neck T-shirt costs less: $51.24 for one and $31.24 each at 51 to 100."
+    },
+    {
+      "question": "Can we add sponsor logos?",
+      "answer": "Yes. Every logo is part of the print and adds nothing to the price."
+    },
+    {
+      "question": "Is there a minimum order?",
+      "answer": "No. Wooter makes each piece to order, so you can order one. The price per piece drops as the count rises, with breaks at 10, 26 and 51."
+    },
+    {
+      "question": "How long do they take?",
+      "answer": "3 to 4 weeks after you approve the design, three on average. Wooter's paid rush takes 1 to 2 weeks."
+    }
+  ],
+  "links": [
+    {
+      "label": "Archery shirts",
+      "href": "/category/archery"
+    },
+    {
+      "label": "Quarter zip archery shirt",
+      "href": "/products/bowling-shirts-archery"
+    },
+    {
+      "label": "Archery T-shirts",
+      "href": "/products/crew-neck-t-shirts-archery"
+    },
+    {
+      "label": "Jersey size chart",
+      "href": "/guides/jersey-size-chart"
+    },
+    {
+      "label": "Get a free design",
+      "href": "/design-request/products"
+    }
+  ],
+  "related": [],
+  "price": {
+    "label": "A quarter zip archery shirt",
+    "path": "/products/bowling-shirts-archery",
+    "t1": "62.49",
+    "t10": "43.74",
+    "t51": "37.49",
+    "checked": "December 15, 2026"
+  },
+  "sources": "Wooter publishes this guide. {{priceSource}} Wooter product details and lead times are from wooter.com on December 15, 2026. Prices and lead times change, so confirm before you order."
+}
