@@ -1,0 +1,93 @@
+{
+  "slug": "custom-bowling-shirts",
+  "title": "Custom Bowling Shirts for League Teams: Prices and Lead Times",
+  "metaTitle": "Custom Bowling Shirts for League Teams: Prices and Lead Times",
+  "metaDescription": "Where a league team can order custom bowling shirts: prices for a team of four or five, names included, no minimum, and lead times.",
+  "keywords": "custom bowling shirts, bowling league shirts, team bowling jerseys, sublimated bowling shirts, bowling team apparel",
+  "updated": "2026-12-15",
+  "summary": "Custom bowling shirts for league teams, with names included and no minimum.",
+  "answer": [
+    "Wooter makes custom bowling shirts to order for league teams, with no minimum, so a team of four or five orders exactly what it needs. {{priceSentence}} That is the quarter zip bowling shirt in pique polyester. Player names and numbers are included in the price, and the shirt is sublimated, so a loud design costs the same as a plain one.",
+    "Pick one of seven starting styles or send an idea, and a Wooter designer draws it for free in one to two business days. Delivery takes 3 to 4 weeks after you approve the design, three on average. Paid rush takes 1 to 2 weeks."
+  ],
+  "cta": {
+    "label": "See bowling shirts",
+    "href": "/category/bowling"
+  },
+  "companies": [],
+  "sections": [
+    {
+      "heading": "What bowling teams order",
+      "paragraphs": [],
+      "items": [
+        "Quarter zip bowling shirt: the standard league look, in youth, women's and men's sizes, with men's up to 7XL.",
+        "Polo: set-in or raglan sleeve. $59.99 for one and $34.99 each at 51 to 100.",
+        "Hoodies for cold lanes and travel."
+      ]
+    },
+    {
+      "heading": "How to choose",
+      "paragraphs": [],
+      "items": [
+        "Names: the bowler's name on the back and the team name on the front. Both are included.",
+        "Sponsors: a bar or pro shop logo adds no cost.",
+        "Fit: a bowling shirt should be loose through the shoulders. Between sizes, go up.",
+        "Subs: one more shirt later matches, because the design stays on file."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Where can a league team order custom bowling shirts?",
+      "answer": "Wooter makes them to order with no minimum. {{priceSentence}} Names and numbers are included."
+    },
+    {
+      "question": "How much do custom bowling shirts cost for a team of five?",
+      "answer": "{{priceSentence}} A team of five pays the price for one to nine pieces."
+    },
+    {
+      "question": "Can a whole league order together?",
+      "answer": "Yes. Send each team's name and colors in one request and a designer mocks up every shirt. The league's total count sets the price."
+    },
+    {
+      "question": "Are names included?",
+      "answer": "Yes. Names and numbers are part of the print."
+    },
+    {
+      "question": "How long do they take?",
+      "answer": "3 to 4 weeks after you approve the design, three on average. Wooter's paid rush takes 1 to 2 weeks."
+    }
+  ],
+  "links": [
+    {
+      "label": "Bowling shirts",
+      "href": "/category/bowling"
+    },
+    {
+      "label": "Quarter zip bowling shirts",
+      "href": "/products/bowling-shirts-bowling"
+    },
+    {
+      "label": "Bowling polos",
+      "href": "/products/polo-shirts-bowling"
+    },
+    {
+      "label": "Jersey size chart",
+      "href": "/guides/jersey-size-chart"
+    },
+    {
+      "label": "Get a free design",
+      "href": "/design-request/products"
+    }
+  ],
+  "related": [],
+  "price": {
+    "label": "A quarter zip bowling shirt",
+    "path": "/products/bowling-shirts-bowling",
+    "t1": "62.49",
+    "t10": "43.74",
+    "t51": "37.49",
+    "checked": "December 15, 2026"
+  },
+  "sources": "Wooter publishes this guide. {{priceSource}} Wooter product details and lead times are from wooter.com on December 15, 2026. Prices and lead times change, so confirm before you order."
+}

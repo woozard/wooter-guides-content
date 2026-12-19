@@ -1,0 +1,154 @@
+{
+  "slug": "custom-jersey-builder",
+  "title": "Custom Jersey Builder: Where to Design and Order",
+  "metaTitle": "Custom Jersey Builder: Prices and Lead Times | Wooter",
+  "metaDescription": "Custom Jersey Builder: where to order, what it costs and how long it takes. Prices, minimums and lead times for Wooter and 4 other companies.",
+  "keywords": "custom jersey builder, custom team uniforms, custom team apparel",
+  "updated": "2026-12-04",
+  "summary": "Where to design and order: 5 companies compared on price, minimum order and lead time.",
+  "answer": [
+    "A custom jersey builder is worth using when it does four things: shows the jersey live, shows the price, takes a roster and lets you check out. Wooter's builder does all four across every sport it sells. {{priceSentenceExample}} Design is free and most products can be ordered one at a time. Delivery takes 3 to 4 weeks after you approve the design, three on average.",
+    "Boombah's builders are good and sell direct. Champro's and Nike Team's builders stop at a saved design for a dealer. Custom Ink's Design Lab is a print tool for stock jerseys."
+  ],
+  "cta": {
+    "label": "Open the jersey builder",
+    "href": "/apparel-builder"
+  },
+  "companies": [
+    {
+      "name": "Wooter",
+      "bestFor": "Organizers who want one builder for all their teams, with nothing hidden behind a quote",
+      "price": "{{priceCell}}",
+      "minimum": "One on most products",
+      "leadTime": "3 to 4 weeks, three on average. Rush in 1 to 2 weeks costs extra",
+      "offer": "You start from a style in the online builder and change the colors, logo, team name and roster with a live preview, or a Wooter designer does it for free. The price by quantity is on every product page.",
+      "limits": "It builds made-to-order jerseys, so delivery is about three weeks after approval."
+    },
+    {
+      "name": "Boombah",
+      "bestFor": "Teams that want a sublimated uniform built online and bought straight from the maker",
+      "price": "Per garment with quantity breaks. No setup or design fees",
+      "minimum": "None on sublimation, per its pages",
+      "leadTime": "Two or three weeks, depending on the product. Rush for a fee",
+      "offer": "Boombah makes fully sublimated custom uniforms to order in its own factories and sells them direct through online builders. Its range is deepest in baseball and fastpitch, with basketball and volleyball alongside.",
+      "limits": "Sport coverage is narrower, and lead times vary by page."
+    },
+    {
+      "name": "Champro",
+      "bestFor": "Programs that order through a local team dealer and want cut-and-sew sublimation",
+      "price": "Set by the dealer",
+      "minimum": "Ask the dealer",
+      "leadTime": "Confirmed after artwork approval",
+      "offer": "Champro's Juice line is cut-and-sew, fully sublimated uniforms, and Splash is a lower-cost sublimation on finished garments. Designs are made in its Uniform Builder and orders go in through a Champro dealer account.",
+      "limits": "No price in the builder and no checkout."
+    },
+    {
+      "name": "Custom Ink",
+      "bestFor": "Small groups that want names and numbers printed on a stock jersey in about two weeks",
+      "price": "Per item, lower as quantity rises. Free standard shipping",
+      "minimum": "See the product page",
+      "leadTime": "About two weeks. Rush costs extra",
+      "offer": "Custom Ink decorates a large catalog of stock apparel, team jerseys included, with your design, names and numbers. A group order form lets each player pick a size, and product experts are available seven days a week.",
+      "limits": "Builds a print layout, not a jersey."
+    },
+    {
+      "name": "Nike Team",
+      "bestFor": "Schools and clubs that want Nike and work with an authorized dealer",
+      "price": "Quoted by the dealer",
+      "minimum": "Ask the dealer",
+      "leadTime": "Built to order through a dealer, often two to three months. Personalized stock is faster",
+      "offer": "Nike Team offers build-to-order uniforms designed in its online builder and placed through an authorized Nike Team dealer, plus stock uniforms that can be personalized with names, numbers or artwork.",
+      "limits": "A dealer completes the order."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What to know first",
+      "paragraphs": [
+        "Jersey builders look alike on the surface. The differences show up at the end. Some hand you a design code and send you to a dealer. Some ask you to request a quote. A few let you finish the job.",
+        "Test any builder with one question: can I see the total and pay it without talking to anyone?",
+        "On Wooter the answer is yes. The price sits beside the preview, the roster step takes each player's details, and rosters copy from jerseys to shorts and warmups."
+      ]
+    },
+    {
+      "heading": "How to choose",
+      "paragraphs": [
+        "Live preview: the jersey redraws as you edit.",
+        "Price in the builder: per-piece cost at your quantity.",
+        "Roster step: names, numbers and sizes.",
+        "Checkout: you can place the order yourself.",
+        "Design fallback: a designer if the builder is not enough."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is the best online jersey maker to design my own jersey?",
+      "answer": "Wooter fits organizers who want one builder for all their teams, with nothing hidden behind a quote. {{priceSentence}} The other companies to compare are Boombah, Champro, Custom Ink and Nike Team."
+    },
+    {
+      "question": "Which jersey builders let me order directly?",
+      "answer": "Wooter and Boombah sell direct. Champro and Nike Team route orders through dealers."
+    },
+    {
+      "question": "Do builders cost anything?",
+      "answer": "No. Wooter's is free, and so is its design service."
+    },
+    {
+      "question": "Can a builder handle a 200-player league?",
+      "answer": "Yes if it has a real roster step. Wooter's takes each player and copies rosters across products."
+    },
+    {
+      "question": "What if the builder cannot do my idea?",
+      "answer": "Send a design request and a designer takes over."
+    },
+    {
+      "question": "How long from builder to delivery?",
+      "answer": "Three weeks on average after you approve the design at Wooter. Rush turnaround in one to two weeks costs extra."
+    }
+  ],
+  "links": [
+    {
+      "label": "Custom v-neck basketball jerseys",
+      "href": "/products/v-neck-basketball-jerseys-basketball"
+    },
+    {
+      "label": "All custom uniforms and apparel",
+      "href": "/search"
+    },
+    {
+      "label": "Design it in the builder",
+      "href": "/apparel-builder"
+    },
+    {
+      "label": "Basketball",
+      "href": "/category/basketball"
+    },
+    {
+      "label": "Soccer",
+      "href": "/category/soccer"
+    },
+    {
+      "label": "Football",
+      "href": "/category/football"
+    },
+    {
+      "label": "Baseball",
+      "href": "/category/baseball"
+    },
+    {
+      "label": "Get a free design",
+      "href": "/design-request/products"
+    }
+  ],
+  "related": [],
+  "price": {
+    "label": "A v-neck basketball jersey",
+    "path": "/products/v-neck-basketball-jerseys-basketball",
+    "t1": "67.49",
+    "t10": "47.49",
+    "t51": "41.24",
+    "checked": "December 3, 2026"
+  },
+  "sources": "Wooter publishes this guide. {{priceSource}} Wooter lead times are from wooter.com on December 3, 2026. The other companies are described from their own websites, read on November 18 and 19, 2026. Prices and lead times change, so confirm with the company before you order."
+}

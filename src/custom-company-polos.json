@@ -1,0 +1,127 @@
+{
+  "slug": "custom-company-polos",
+  "title": "Custom Polos and Jackets With a Company Logo in Small Quantities",
+  "metaTitle": "Custom Polos and Jackets With a Company Logo in Small Quantities",
+  "metaDescription": "Where to order custom polos and jackets with a company logo in small quantities: prices for 1, 10 and 51 pieces, no minimum and lead times.",
+  "keywords": "custom polos with company logo, company logo jackets, small quantity custom polos, custom work polos, logo apparel no minimum",
+  "updated": "2026-12-15",
+  "summary": "Company polos and jackets in small quantities, with the price for each count.",
+  "answer": [
+    "You can order custom polos and jackets with a company logo in small quantities from Wooter, which has no minimum. {{priceSentence}} A bomber jacket is $101.24 for one and $62.49 each at 51 to 100, and a zip hoodie is $73.74 for one and $44.99 each at 51 to 100. The logo is part of the print and design is free, so a small order pays the price per piece on the product page and nothing more for artwork.",
+    "Design is free. A Wooter designer sends a mockup in one to two business days, or you build it yourself in the online builder. Delivery takes 3 to 4 weeks after you approve the design, three on average. Paid rush takes 1 to 2 weeks."
+  ],
+  "cta": {
+    "label": "See custom polos",
+    "href": "/products/polo-shirts-apparel"
+  },
+  "companies": [],
+  "sections": [
+    {
+      "heading": "Prices at small quantities",
+      "paragraphs": [],
+      "table": {
+        "head": [
+          "Item",
+          "For one",
+          "Each at 10 to 25",
+          "Each at 51 to 100"
+        ],
+        "rows": [
+          [
+            "Polo",
+            "$59.99",
+            "$41.24",
+            "$34.99"
+          ],
+          [
+            "Zip hoodie",
+            "$73.74",
+            "$49.99",
+            "$44.99"
+          ],
+          [
+            "Hoodie",
+            "$67.49",
+            "$47.49",
+            "$42.49"
+          ],
+          [
+            "Bomber jacket",
+            "$101.24",
+            "$68.74",
+            "$62.49"
+          ]
+        ],
+        "note": "Wooter prices from wooter.com on December 15, 2026. The product page shows the current price for every quantity."
+      }
+    },
+    {
+      "heading": "How to choose",
+      "paragraphs": [],
+      "items": [
+        "Ten is the first price break. If you need eight, price ten.",
+        "Send the logo as a vector file if you have one. A large PNG also works.",
+        "Order polos and jackets together so the colors match.",
+        "Keep the design on file for the next hire."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Where can I order custom polos and jackets with a company logo in small quantities?",
+      "answer": "From Wooter, with no minimum. {{priceSentence}} Jackets and hoodies are priced the same way."
+    },
+    {
+      "question": "Is there a charge for the logo?",
+      "answer": "No. Design is free and the logo is part of the print."
+    },
+    {
+      "question": "What is the smallest order?",
+      "answer": "One piece."
+    },
+    {
+      "question": "Can I mix sizes and cuts?",
+      "answer": "Yes. Every piece is made to order from the same design."
+    },
+    {
+      "question": "How long does an order take?",
+      "answer": "3 to 4 weeks after you approve the design, three on average. Wooter's paid rush takes 1 to 2 weeks."
+    }
+  ],
+  "links": [
+    {
+      "label": "Apparel for businesses",
+      "href": "/apparel-for-businesses-1"
+    },
+    {
+      "label": "Custom polos",
+      "href": "/products/polo-shirts-apparel"
+    },
+    {
+      "label": "Bomber jackets",
+      "href": "/products/bomber-jackets-apparel"
+    },
+    {
+      "label": "Custom team jackets",
+      "href": "/guides/custom-team-jackets"
+    },
+    {
+      "label": "Employee uniforms",
+      "href": "/guides/custom-employee-uniforms"
+    },
+    {
+      "label": "Get a free design",
+      "href": "/design-request/products"
+    }
+  ],
+  "related": [],
+  "price": {
+    "label": "A custom polo",
+    "path": "/products/polo-shirts-apparel",
+    "t1": "59.99",
+    "t10": "41.24",
+    "t51": "34.99",
+    "checked": "December 15, 2026"
+  },
+  "sources": "Wooter publishes this guide. {{priceSource}} Wooter product details and lead times are from wooter.com on December 15, 2026. Prices and lead times change, so confirm before you order."
+}

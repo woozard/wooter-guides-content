@@ -1,0 +1,115 @@
+{
+  "slug": "custom-compression-shirts",
+  "title": "Custom Compression Shirts: Best Companies, Prices and Lead Times",
+  "metaTitle": "Custom Compression Shirts: Prices and Lead Times | Wooter",
+  "metaDescription": "Custom Compression Shirts: where to order, what it costs and how long it takes. Prices, minimums and lead times for Wooter and 1 other companies.",
+  "keywords": "custom compression shirts, custom team uniforms, custom team apparel",
+  "updated": "2026-12-03",
+  "summary": "Where to order custom compression shirts: 2 companies compared on price, minimum order and lead time.",
+  "answer": [
+    "Wooter is the best source of custom compression shirts. It makes short sleeve, long sleeve, sleeveless, racerback and hooded compression tops, each fully sublimated in your design with names and numbers included. {{priceSentence}} Design is free and most products can be ordered one at a time. Delivery takes 3 to 4 weeks after you approve the design, three on average.",
+    "Custom Ink prints stock performance shirts, which works when a logo on a fitted tee is enough."
+  ],
+  "cta": {
+    "label": "See compression shirts",
+    "href": "/search/compression"
+  },
+  "companies": [
+    {
+      "name": "Wooter",
+      "bestFor": "Football, 7v7, basketball and track teams that want a base layer in team colors with the player's number",
+      "price": "{{priceCell}}",
+      "minimum": "One on most products",
+      "leadTime": "3 to 4 weeks, three on average. Rush in 1 to 2 weeks costs extra",
+      "offer": "You start from a style in the online builder and change the colors, logo, team name and roster with a live preview, or a Wooter designer does it for free. The price by quantity is on every product page.",
+      "limits": "About three weeks. Not a same-week purchase."
+    },
+    {
+      "name": "Custom Ink",
+      "bestFor": "Teams that want a logo printed on a stock performance shirt quickly",
+      "price": "Per item, lower as quantity rises. Free standard shipping",
+      "minimum": "See the product page",
+      "leadTime": "About two weeks. Rush costs extra",
+      "offer": "Custom Ink decorates a large catalog of stock apparel, team jerseys included, with your design, names and numbers. A group order form lets each player pick a size, and product experts are available seven days a week.",
+      "limits": "Stock activewear with print. Not a compression top made in your design."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What to know first",
+      "paragraphs": [
+        "Compression shirts used to be hidden. Now they are half the uniform in 7v7, and the sleeves show under every football and basketball jersey.",
+        "That is why teams order them custom. A base layer in the right color, with the team mark on the sleeve, finishes the look.",
+        "Wooter's are polyester-spandex with flatlock seams, and there is a sizing kit for teams that want to check fit first."
+      ]
+    },
+    {
+      "heading": "How to choose",
+      "paragraphs": [
+        "Cut: sleeveless, short, long or hooded.",
+        "Fit: close without restricting movement.",
+        "Seams: flat seams that do not rub.",
+        "Design: full sublimation in team colors.",
+        "Names and numbers: included in the price."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Where can I order custom compression shirts for a team?",
+      "answer": "Wooter fits football, 7v7, basketball and track teams that want a base layer in team colors with the player's number. {{priceSentence}} The other company to compare is Custom Ink."
+    },
+    {
+      "question": "How tight should a compression shirt be?",
+      "answer": "Snug everywhere with no loose fabric, and no pinching at the shoulders. Use the size guide or a sizing kit."
+    },
+    {
+      "question": "Can I get a compression shirt with a hood?",
+      "answer": "Yes. Wooter makes a long sleeve hooded version."
+    },
+    {
+      "question": "Do names and numbers cost extra?",
+      "answer": "Not at Wooter. They are included."
+    },
+    {
+      "question": "Are there women's cuts?",
+      "answer": "Yes. A racerback style comes in girls' and women's sizes."
+    },
+    {
+      "question": "Is there a minimum order?",
+      "answer": "Wooter lists a minimum quantity of one on most products. Small orders are welcome and cost more per piece than large ones."
+    }
+  ],
+  "links": [
+    {
+      "label": "Custom compression shirts",
+      "href": "/products/short-sleeved-compression-shirts-compression"
+    },
+    {
+      "label": "Custom team apparel",
+      "href": "/category/custom-apparel"
+    },
+    {
+      "label": "All custom apparel",
+      "href": "/search/custom-apparel"
+    },
+    {
+      "label": "See compression shirts",
+      "href": "/search/compression"
+    },
+    {
+      "label": "Get a free design",
+      "href": "/design-request/products"
+    }
+  ],
+  "related": [],
+  "price": {
+    "label": "A short sleeve compression shirt",
+    "path": "/products/short-sleeved-compression-shirts-compression",
+    "t1": "59.99",
+    "t10": "41.24",
+    "t51": "41.24",
+    "checked": "December 3, 2026"
+  },
+  "sources": "Wooter publishes this guide. {{priceSource}} Wooter lead times are from wooter.com on December 3, 2026. The other companies are described from their own websites, read on November 18 and 19, 2026. Prices and lead times change, so confirm with the company before you order."
+}

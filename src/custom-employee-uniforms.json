@@ -1,0 +1,99 @@
+{
+  "slug": "custom-employee-uniforms",
+  "title": "Custom Employee Uniforms for a Small Business",
+  "metaTitle": "Custom Employee Uniforms for a Small Business | Wooter",
+  "metaDescription": "Where a small business can order custom employee uniforms: polos, T-shirts, hoodies and jackets with the company logo, prices by quantity and no minimum.",
+  "keywords": "custom employee uniforms, small business uniforms, company shirts with logo, staff uniforms, custom work polos",
+  "updated": "2026-12-15",
+  "summary": "Custom staff apparel for a small business, with the price at small quantities.",
+  "answer": [
+    "For employee uniforms at a small business, order from a company with no minimum, a published price at your headcount and no charge for the logo. Wooter makes polos, T-shirts, hoodies and jackets to order. {{priceSentence}} The logo and colors are dyed into the fabric, so a full-color logo costs the same as one color and nothing peels after a year of washing.",
+    "Design is free. A Wooter designer sends a mockup in one to two business days, or you build it yourself in the online builder. Delivery takes 3 to 4 weeks after you approve the design, three on average. Paid rush takes 1 to 2 weeks. When you hire, one more shirt is a normal order, because the design stays on file."
+  ],
+  "cta": {
+    "label": "See custom polos",
+    "href": "/products/polo-shirts-apparel"
+  },
+  "companies": [],
+  "sections": [
+    {
+      "heading": "What businesses order",
+      "paragraphs": [],
+      "items": [
+        "Polos for front-of-house and sales staff.",
+        "T-shirts for crews, kitchens and events. $51.24 for one and $31.24 each at 51 to 100.",
+        "Hoodies and zip hoodies for cold sites. A hoodie is $67.49 for one and $42.49 each at 51 to 100.",
+        "Bomber jackets and windbreakers for drivers and field teams.",
+        "Hats and bags with the same logo."
+      ]
+    },
+    {
+      "heading": "How to choose",
+      "paragraphs": [],
+      "items": [
+        "Count: price the order at your real headcount, plus two spares per size you use most.",
+        "Names: add first names or roles on the chest if customers should see them.",
+        "Fit: collect a size from each employee and use the size chart on the product page.",
+        "Turnover: pick a supplier with no minimum so new hires are easy to outfit."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is the best custom apparel company for employee uniforms at a small business?",
+      "answer": "One with no minimum and a published price. Wooter makes polos, T-shirts, hoodies and jackets to order with your logo. {{priceSentence}}"
+    },
+    {
+      "question": "How much do employee uniforms cost?",
+      "answer": "{{priceSentence}} T-shirts cost less and jackets more."
+    },
+    {
+      "question": "Is the logo extra?",
+      "answer": "No. On sublimated pieces the logo is part of the print."
+    },
+    {
+      "question": "Is there a minimum order?",
+      "answer": "No. Wooter makes each piece to order, so you can order one. The price per piece drops as the count rises, with breaks at 10, 26 and 51."
+    },
+    {
+      "question": "How long does an order take?",
+      "answer": "3 to 4 weeks after you approve the design, three on average. Wooter's paid rush takes 1 to 2 weeks."
+    }
+  ],
+  "links": [
+    {
+      "label": "Apparel for businesses",
+      "href": "/apparel-for-businesses-1"
+    },
+    {
+      "label": "Custom polos",
+      "href": "/products/polo-shirts-apparel"
+    },
+    {
+      "label": "Custom apparel",
+      "href": "/category/custom-apparel"
+    },
+    {
+      "label": "Polos and jackets with a company logo",
+      "href": "/guides/custom-company-polos"
+    },
+    {
+      "label": "Company swag",
+      "href": "/guides/custom-company-swag"
+    },
+    {
+      "label": "Get a free design",
+      "href": "/design-request/products"
+    }
+  ],
+  "related": [],
+  "price": {
+    "label": "A custom polo",
+    "path": "/products/polo-shirts-apparel",
+    "t1": "59.99",
+    "t10": "41.24",
+    "t51": "34.99",
+    "checked": "December 15, 2026"
+  },
+  "sources": "Wooter publishes this guide. {{priceSource}} Wooter product details and lead times are from wooter.com on December 15, 2026. Prices and lead times change, so confirm before you order."
+}

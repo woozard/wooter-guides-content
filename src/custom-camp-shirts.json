@@ -1,0 +1,94 @@
+{
+  "slug": "custom-camp-shirts",
+  "title": "Custom Shirts and Jerseys for a Summer Sports Camp",
+  "metaTitle": "Custom Shirts and Jerseys for a Summer Sports Camp | Wooter",
+  "metaDescription": "Where to order custom shirts or jerseys for a summer sports camp: the price for 200 campers, youth sizes, a color per group and when to order.",
+  "keywords": "custom camp shirts, summer sports camp shirts, camp jerseys, custom camp t-shirts, basketball camp jerseys",
+  "updated": "2026-12-15",
+  "summary": "Custom camp shirts and jerseys, with the price at camp sizes and an ordering timeline.",
+  "answer": [
+    "For a summer sports camp, order sublimated T-shirts or jerseys from a company with youth sizes, a price that drops with quantity and no charge for extra colors. Wooter makes them to order. {{priceSentence}} At 101 to 250 shirts the price is $28.74 each, so 200 campers come to $5,748 at the listed price.",
+    "Design is free and comes back in one to two business days. Delivery takes 3 to 4 weeks after you approve the design, so order by early May for a June camp. There is no minimum, so late sign-ups are a small second order."
+  ],
+  "cta": {
+    "label": "See custom T-shirts",
+    "href": "/products/crew-neck-t-shirts-apparel"
+  },
+  "companies": [],
+  "sections": [
+    {
+      "heading": "What camps order",
+      "paragraphs": [],
+      "items": [
+        "Camper T-shirt: one design in youth sizes YXS to YXL, with adult sizes for older campers.",
+        "Reversible jerseys or pinnies for scrimmages, so teams can be split any way.",
+        "Staff shirts in a different color.",
+        "A color per week or per age group. On a sublimated shirt a color change costs nothing."
+      ]
+    },
+    {
+      "heading": "How to plan the order",
+      "paragraphs": [],
+      "items": [
+        "Collect sizes on the registration form.",
+        "Set a registration cutoff four to five weeks before camp.",
+        "Put a sponsor on the back to cover the cost. The logo adds nothing to the price.",
+        "Add each camper's name if you want. Names are part of the print."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Where can I order custom shirts or jerseys for a summer sports camp with 200 kids?",
+      "answer": "Wooter makes them to order in youth and adult sizes. At 200 shirts a sublimated T-shirt is $28.74 each, with design included."
+    },
+    {
+      "question": "How much do camp shirts cost?",
+      "answer": "{{priceSentence}} At 101 to 250 shirts the price is $28.74 each."
+    },
+    {
+      "question": "Can each week have a different color?",
+      "answer": "Yes. The shirt is sublimated, so changing colors does not change the price."
+    },
+    {
+      "question": "Is there a minimum order?",
+      "answer": "No. Wooter makes each piece to order, so you can order one. The price per piece drops as the count rises, with breaks at 10, 26 and 51."
+    },
+    {
+      "question": "How early should a camp order?",
+      "answer": "Five to six weeks before the first day. Production takes 3 to 4 weeks after you approve the design."
+    }
+  ],
+  "links": [
+    {
+      "label": "Custom T-shirts",
+      "href": "/products/crew-neck-t-shirts-apparel"
+    },
+    {
+      "label": "Custom youth jerseys",
+      "href": "/guides/custom-youth-jerseys"
+    },
+    {
+      "label": "Reversible basketball jerseys",
+      "href": "/guides/reversible-basketball-jerseys"
+    },
+    {
+      "label": "Youth jersey size chart",
+      "href": "/guides/youth-jersey-size-chart"
+    },
+    {
+      "label": "Get a free design",
+      "href": "/design-request/products"
+    }
+  ],
+  "related": [],
+  "price": {
+    "label": "A sublimated T-shirt",
+    "path": "/products/crew-neck-t-shirts-apparel",
+    "t1": "51.24",
+    "t10": "34.99",
+    "t51": "31.24",
+    "checked": "December 15, 2026"
+  },
+  "sources": "Wooter publishes this guide. {{priceSource}} Wooter product details and lead times are from wooter.com on December 15, 2026. Prices and lead times change, so confirm before you order."
+}

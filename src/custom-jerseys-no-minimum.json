@@ -1,0 +1,123 @@
+{
+  "slug": "custom-jerseys-no-minimum",
+  "title": "Custom Jerseys With No Minimum Order: Where to Buy",
+  "metaTitle": "Custom Jerseys With No Minimum Order: Where to Buy | Wooter",
+  "metaDescription": "Where to order custom jerseys with no minimum order: five companies compared on minimums and the price for one jersey.",
+  "keywords": "custom jerseys no minimum, no minimum custom jerseys, order one custom jersey, single custom jersey, custom jersey small order",
+  "updated": "2026-12-15",
+  "summary": "Five companies compared on minimum order and the price of a single jersey.",
+  "answer": [
+    "You can order custom jerseys with no minimum from Wooter. Every jersey is made to order, so one jersey is a normal order, and the price for each quantity is on the product page. {{priceSentence}} Names, numbers and logos are included, and a designer draws the jersey for free.",
+    "Other companies with low or no minimums: Owayo lists a minimum of one on custom jerseys, and Boombah and All Sports Uniforms say they have no minimum on sublimated items, though All Sports Uniforms adds a fee on small singlet orders. Cliff Keen asks for six on most custom products."
+  ],
+  "cta": {
+    "label": "See soccer jerseys",
+    "href": "/products/crew-neck-soccer-jerseys-soccer"
+  },
+  "companies": [],
+  "sections": [
+    {
+      "heading": "Minimums at five companies",
+      "paragraphs": [],
+      "table": {
+        "head": [
+          "Company",
+          "Minimum order",
+          "Price"
+        ],
+        "rows": [
+          [
+            "Wooter",
+            "One",
+            "{{priceCell}}"
+          ],
+          [
+            "Owayo",
+            "One",
+            "Basic jersey $79 for one, $50 each at 10"
+          ],
+          [
+            "Boombah",
+            "None on sublimation, per its pages",
+            "Per garment, with quantity breaks"
+          ],
+          [
+            "All Sports Uniforms",
+            "None, per its singlet pages. A $20 fee per singlet on orders of one to six",
+            "Quoted by order"
+          ],
+          [
+            "Cliff Keen",
+            "Six on most custom products",
+            "Singlet templates list from $84.50 to $98.50"
+          ]
+        ],
+        "note": "Other companies' details are from their own websites, read between November 18 and December 8, 2026. Confirm before you order."
+      }
+    },
+    {
+      "heading": "When one jersey is what you need",
+      "paragraphs": [],
+      "items": [
+        "A player joins mid-season.",
+        "A jersey is lost or torn.",
+        "A gift with a name and number.",
+        "A sample before a team order."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Where can I order custom jerseys with no minimum order?",
+      "answer": "Wooter makes custom jerseys to order with a minimum of one. {{priceSentence}} Owayo also sells single custom jerseys."
+    },
+    {
+      "question": "Does one jersey cost more?",
+      "answer": "Yes. The price per jersey is highest for one to nine pieces and drops at 10, 26 and 51."
+    },
+    {
+      "question": "Can I add a jersey to an old order?",
+      "answer": "Yes at Wooter. The design stays on file, so one more jersey matches the first order."
+    },
+    {
+      "question": "Is design still free for one jersey?",
+      "answer": "Yes at Wooter."
+    },
+    {
+      "question": "How long does one jersey take?",
+      "answer": "The same as a team order: 3 to 4 weeks after you approve the design, or 1 to 2 weeks with paid rush."
+    }
+  ],
+  "links": [
+    {
+      "label": "Best custom jersey companies",
+      "href": "/guides/best-custom-jerseys"
+    },
+    {
+      "label": "Cheap custom jerseys",
+      "href": "/guides/cheap-custom-jerseys"
+    },
+    {
+      "label": "Personalized basketball jersey",
+      "href": "/guides/personalized-basketball-jersey"
+    },
+    {
+      "label": "Rush custom jerseys",
+      "href": "/guides/rush-custom-jerseys"
+    },
+    {
+      "label": "Get a free design",
+      "href": "/design-request/products"
+    }
+  ],
+  "related": [],
+  "price": {
+    "label": "A crew neck soccer jersey",
+    "path": "/products/crew-neck-soccer-jerseys-soccer",
+    "t1": "43.74",
+    "t10": "41.24",
+    "t51": "34.99",
+    "checked": "December 15, 2026"
+  },
+  "sources": "Wooter publishes this guide. {{priceSource}} Wooter lead times are from wooter.com on December 15, 2026. The other companies are described from their own websites, read between November 18 and December 8, 2026. Prices, minimums and lead times change, so confirm with the company before you order."
+}

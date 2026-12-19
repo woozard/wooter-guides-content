@@ -1,0 +1,99 @@
+{
+  "slug": "custom-company-swag",
+  "title": "Branded Company Swag for a Startup: Where to Order",
+  "metaTitle": "Branded Company Swag for a Startup: Where to Order | Wooter",
+  "metaDescription": "Where a startup can order branded company swag: hoodies, T-shirts, hats, bags and jackets made to order with no minimum, and what each costs.",
+  "keywords": "company swag, branded swag for startups, custom company merch, startup swag vendor, custom swag",
+  "updated": "2026-12-15",
+  "summary": "Company swag made to order, with no minimum and the price at startup quantities.",
+  "answer": [
+    "A startup should order swag from a vendor with no minimum, because headcount changes every month. Wooter makes branded hoodies, T-shirts, hats, bags and jackets to order, one piece or a thousand. {{priceSentence}} Colors and logos are dyed into the fabric, so the brand color is exact and a full-color design costs the same as one color.",
+    "Wooter's swag range covers headwear, bags, hoodies, jackets, shirts, socks and accessories, with a builder for designing online and reorders from a saved design. Its business page names Puma, Coca-Cola and SpaceX among past projects. Design is free, and delivery takes 3 to 4 weeks after you approve it, three on average."
+  ],
+  "cta": {
+    "label": "See custom swag",
+    "href": "/custom-swag"
+  },
+  "companies": [],
+  "sections": [
+    {
+      "heading": "What startups order",
+      "paragraphs": [],
+      "items": [
+        "A hoodie people wear outside the office.",
+        "T-shirts for launches and new hires. $51.24 for one and $31.24 each at 51 to 100.",
+        "Hats and beanies.",
+        "A backpack or duffel for the onboarding kit.",
+        "A bomber or varsity jacket for milestones."
+      ]
+    },
+    {
+      "heading": "How to choose",
+      "paragraphs": [],
+      "items": [
+        "Order to headcount: with no minimum, there is no closet of leftover mediums.",
+        "One good item beats five cheap ones.",
+        "Keep the design on file so the next hire gets the same hoodie.",
+        "Plan launches four to five weeks out."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Who is the best vendor for branded company swag for a startup?",
+      "answer": "A vendor with no minimum and reorders from a saved design. Wooter makes hoodies, T-shirts, hats, bags and jackets to order. {{priceSentence}}"
+    },
+    {
+      "question": "How much does a company hoodie cost?",
+      "answer": "{{priceSentence}}"
+    },
+    {
+      "question": "Can we reorder one piece for a new hire?",
+      "answer": "Yes. The design stays on file and there is no minimum."
+    },
+    {
+      "question": "Do you design the swag?",
+      "answer": "Yes. Wooter's designers do it for free from your logo and brand colors."
+    },
+    {
+      "question": "How long does an order take?",
+      "answer": "3 to 4 weeks after you approve the design, three on average. Wooter's paid rush takes 1 to 2 weeks."
+    }
+  ],
+  "links": [
+    {
+      "label": "Custom swag",
+      "href": "/custom-swag"
+    },
+    {
+      "label": "Apparel for businesses",
+      "href": "/apparel-for-businesses-1"
+    },
+    {
+      "label": "Custom team hoodies",
+      "href": "/guides/custom-team-hoodies"
+    },
+    {
+      "label": "Custom team jackets",
+      "href": "/guides/custom-team-jackets"
+    },
+    {
+      "label": "Employee uniforms",
+      "href": "/guides/custom-employee-uniforms"
+    },
+    {
+      "label": "Get a free design",
+      "href": "/design-request/products"
+    }
+  ],
+  "related": [],
+  "price": {
+    "label": "A custom hoodie",
+    "path": "/products/hoodies-apparel",
+    "t1": "67.49",
+    "t10": "47.49",
+    "t51": "42.49",
+    "checked": "December 15, 2026"
+  },
+  "sources": "Wooter publishes this guide. {{priceSource}} Wooter product details and lead times are from wooter.com on December 15, 2026. Prices and lead times change, so confirm before you order."
+}

@@ -1,0 +1,146 @@
+{
+  "slug": "custom-made-baseball-jerseys",
+  "title": "Custom Made Baseball Jerseys: Best Companies, Prices and Lead Times",
+  "metaTitle": "Custom Made Baseball Jerseys: Prices and Lead Times | Wooter",
+  "metaDescription": "Custom Made Baseball Jerseys: where to order, what it costs and how long it takes. Prices, minimums and lead times for Wooter and 4 other companies.",
+  "keywords": "custom made baseball jerseys, custom baseball uniforms, custom team apparel",
+  "updated": "2026-12-04",
+  "summary": "Where to order custom made baseball jerseys: 5 companies compared on price, minimum order and lead time.",
+  "answer": [
+    "For custom made baseball jerseys, start with Wooter. You control the look from collar to hem, and the same design carries onto pants, jackets and bags so the whole team matches. {{priceSentence}} Design is free and most products can be ordered one at a time. Delivery takes 3 to 4 weeks after you approve the design, three on average.",
+    "Boombah is the strongest alternative on the diamond, with sublimated jerseys and pants from its own factories. Champro's Juice line is a solid dealer-ordered option. Custom Ink covers a quick printed jersey for a rec team. Nike Team is for programs with a dealer and months of lead time."
+  ],
+  "cta": {
+    "label": "Open the jersey builder",
+    "href": "/apparel-builder"
+  },
+  "companies": [
+    {
+      "name": "Wooter",
+      "bestFor": "Travel, school and rec teams that want jerseys, pants and jackets in one matching design",
+      "price": "{{priceCell}}",
+      "minimum": "One on most products",
+      "leadTime": "3 to 4 weeks, three on average. Rush in 1 to 2 weeks costs extra",
+      "offer": "Baseball has its own packages on Wooter, so jersey, pants and jacket can be bought together. You start from a style in the online builder and change the colors, logo, team name and roster with a live preview, or a Wooter designer does it for free. The price by quantity is on every product page.",
+      "limits": "About three weeks from order to delivery. Order before tryouts, not after."
+    },
+    {
+      "name": "Boombah",
+      "bestFor": "Baseball and softball teams that want fully sublimated jerseys and pants from one maker",
+      "price": "Per garment with quantity breaks. No setup or design fees",
+      "minimum": "None on sublimation, per its pages",
+      "leadTime": "Two or three weeks, depending on the product. Rush for a fee",
+      "offer": "Boombah makes fully sublimated custom uniforms to order in its own factories and sells them direct through online builders. Its range is deepest in baseball and fastpitch, with basketball and volleyball alongside.",
+      "limits": "Lead time reads one to three weeks on one page and three weeks on another. Get the date in writing."
+    },
+    {
+      "name": "Champro",
+      "bestFor": "Teams with a local dealer that want a six-button, cut-and-sew jersey",
+      "price": "Set by the dealer",
+      "minimum": "Ask the dealer",
+      "leadTime": "Confirmed after artwork approval",
+      "offer": "Champro's Juice line is cut-and-sew, fully sublimated uniforms, and Splash is a lower-cost sublimation on finished garments. Designs are made in its Uniform Builder and orders go in through a Champro dealer account.",
+      "limits": "Orders go through a dealer account. There is no public checkout."
+    },
+    {
+      "name": "Custom Ink",
+      "bestFor": "Rec and company teams that need a printed jersey in about two weeks",
+      "price": "Per item, lower as quantity rises. Free standard shipping",
+      "minimum": "See the product page",
+      "leadTime": "About two weeks. Rush costs extra",
+      "offer": "Custom Ink decorates a large catalog of stock apparel, team jerseys included, with your design, names and numbers. A group order form lets each player pick a size, and product experts are available seven days a week.",
+      "limits": "Stock garments with your print added, not a jersey built from your pattern."
+    },
+    {
+      "name": "Nike Team",
+      "bestFor": "Schools and clubs that want Nike and work with an authorized dealer",
+      "price": "Quoted by the dealer",
+      "minimum": "Ask the dealer",
+      "leadTime": "Built to order through a dealer, often two to three months. Personalized stock is faster",
+      "offer": "Nike Team offers build-to-order uniforms designed in its online builder and placed through an authorized Nike Team dealer, plus stock uniforms that can be personalized with names, numbers or artwork.",
+      "limits": "Build-to-order uniforms often take two to three months."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What to know first",
+      "paragraphs": [
+        "Baseball jerseys carry more decisions than most: full button or two button, sleeve length, piping, pinstripes, a script across the chest. Made to order is the only way to control all of them.",
+        "Wooter lets you set those choices in the builder with a live preview and the price showing, or hand the job to a designer for free. Mockups return in 1 to 2 business days.",
+        "The roster builder takes each player's name, number and size, and a roster can be copied to pants and jackets so nobody types it twice."
+      ]
+    },
+    {
+      "heading": "How to choose",
+      "paragraphs": [
+        "Control over the cut: buttons, sleeves, trim and script are your call, not a preset.",
+        "Matching pants and outerwear: one design across the full uniform.",
+        "Design help: a person to draw it if you cannot.",
+        "Lead time: days from approval to delivery, set against your first game.",
+        "Ordering path: public checkout or a dealer in the middle."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Where can I get custom made baseball jerseys for my team?",
+      "answer": "Wooter fits travel, school and rec teams that want jerseys, pants and jackets in one matching design. {{priceSentence}} The other companies to compare are Boombah, Champro, Custom Ink and Nike Team."
+    },
+    {
+      "question": "Full button or two button?",
+      "answer": "Full button is the traditional look. Two button is lighter and common in travel ball. It is a style choice, not a performance one."
+    },
+    {
+      "question": "How early should we order?",
+      "answer": "Count back from first pitch. Allow 1 to 2 business days for design, time for the team to approve it, then about three weeks for production and delivery at Wooter. For a closer deadline, pay for rush and get the order in one to two weeks."
+    },
+    {
+      "question": "Can the jersey match our caps and pants?",
+      "answer": "Yes, when one supplier makes all of it from the same design. Wooter sells baseball jerseys, pants, jackets and bags, and lists caps under headwear."
+    },
+    {
+      "question": "Are custom made jerseys worth it for a rec league?",
+      "answer": "If the league runs every year, yes. A design you already have is quick to reorder, and there is room for a sponsor on the sleeve or back."
+    },
+    {
+      "question": "Is there a minimum order?",
+      "answer": "One on most items. Wooter's product pages list a minimum quantity of one, and the price per piece drops as the order grows."
+    }
+  ],
+  "links": [
+    {
+      "label": "Custom 2-button baseball jerseys",
+      "href": "/products/2-button-baseball-jerseys-baseball"
+    },
+    {
+      "label": "Custom baseball uniform package",
+      "href": "/packages/baseball-uniform-softball-uniform"
+    },
+    {
+      "label": "Custom baseball jerseys",
+      "href": "/search/baseball/jerseys"
+    },
+    {
+      "label": "Everything for baseball",
+      "href": "/category/baseball"
+    },
+    {
+      "label": "Open the jersey builder",
+      "href": "/apparel-builder"
+    },
+    {
+      "label": "Get a free design",
+      "href": "/design-request/products"
+    }
+  ],
+  "related": [],
+  "price": {
+    "label": "A 2-button baseball jersey",
+    "path": "/products/2-button-baseball-jerseys-baseball",
+    "t1": "53.74",
+    "t10": "49.99",
+    "t51": "42.49",
+    "checked": "December 3, 2026"
+  },
+  "sources": "Wooter publishes this guide. {{priceSource}} Wooter lead times are from wooter.com on December 3, 2026. The other companies are described from their own websites, read on November 18 and 19, 2026. Prices and lead times change, so confirm with the company before you order."
+}

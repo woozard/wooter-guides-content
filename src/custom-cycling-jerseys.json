@@ -1,0 +1,97 @@
+{
+  "slug": "custom-cycling-jerseys",
+  "title": "Custom Cycling Jerseys for Clubs, Teams and Charity Rides",
+  "metaTitle": "Custom Cycling Jerseys for Clubs, Teams and Charity Rides",
+  "metaDescription": "Where to order custom cycling jerseys for a club or a charity ride: prices by quantity, no minimum, sponsor logos, matching shorts and lead times.",
+  "keywords": "custom cycling jerseys, cycling club jerseys, charity ride jerseys, custom cycling kit, team cycling jerseys",
+  "updated": "2026-12-15",
+  "summary": "Custom cycling jerseys for clubs and charity rides, with the price at each order size.",
+  "answer": [
+    "Wooter makes custom cycling jerseys to order for clubs, race teams and charity rides, with no minimum. {{priceSentence}} Matching cycling shorts are $49.99 for one and $41.24 each at 51 to 100. The jersey is sublimated, so sponsor logos, a ride name and as many colors as you want are dyed into the fabric at one price.",
+    "Design is free. A Wooter designer sends a mockup in one to two business days, or you build it yourself in the online builder. Delivery takes 3 to 4 weeks after you approve the design, three on average. Paid rush takes 1 to 2 weeks. For a charity ride, count back four weeks from the event and add a week to collect sizes."
+  ],
+  "cta": {
+    "label": "See cycling jerseys",
+    "href": "/category/cycling"
+  },
+  "companies": [],
+  "sections": [
+    {
+      "heading": "What clubs and rides order",
+      "paragraphs": [],
+      "items": [
+        "Jersey: short sleeve, in youth, women's and men's sizes, with men's up to 7XL.",
+        "Shorts in the same design.",
+        "Event extras: T-shirts for volunteers and a hat or bag for finishers."
+      ]
+    },
+    {
+      "heading": "How to choose",
+      "paragraphs": [],
+      "items": [
+        "Sponsors: give the chest and back to the sponsors who pay the most. Sublimation does not charge by the logo.",
+        "Sizes: riders differ on fit. Share the size chart and collect a size from each rider.",
+        "Who pays: one bulk order is cheapest per jersey. A Fan Shop lets each rider pay for their own.",
+        "Deadline: close orders five weeks before the ride."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Where can a club or charity ride order custom cycling jerseys?",
+      "answer": "Wooter makes them to order with no minimum. {{priceSentence}} Design is free and sponsor logos add no cost."
+    },
+    {
+      "question": "How much do custom cycling jerseys cost?",
+      "answer": "{{priceSentence}}"
+    },
+    {
+      "question": "Can each rider order and pay separately?",
+      "answer": "Yes. A Fan Shop is a free online store for your ride or club. Each rider orders and pays, and the jersey ships to them."
+    },
+    {
+      "question": "Is there a minimum order?",
+      "answer": "No. Wooter makes each piece to order, so you can order one. The price per piece drops as the count rises, with breaks at 10, 26 and 51."
+    },
+    {
+      "question": "How long do they take?",
+      "answer": "3 to 4 weeks after you approve the design, three on average. Wooter's paid rush takes 1 to 2 weeks."
+    }
+  ],
+  "links": [
+    {
+      "label": "Cycling jerseys and shorts",
+      "href": "/category/cycling"
+    },
+    {
+      "label": "Cycling jerseys",
+      "href": "/products/cycling-jersey-cycling"
+    },
+    {
+      "label": "Cycling shorts",
+      "href": "/products/cycling-short-cycling"
+    },
+    {
+      "label": "How a team store works",
+      "href": "/guides/team-stores-for-fundraising"
+    },
+    {
+      "label": "Jersey size chart",
+      "href": "/guides/jersey-size-chart"
+    },
+    {
+      "label": "Get a free design",
+      "href": "/design-request/products"
+    }
+  ],
+  "related": [],
+  "price": {
+    "label": "A cycling jersey",
+    "path": "/products/cycling-jersey-cycling",
+    "t1": "62.49",
+    "t10": "56.24",
+    "t51": "49.99",
+    "checked": "December 15, 2026"
+  },
+  "sources": "Wooter publishes this guide. {{priceSource}} Wooter product details and lead times are from wooter.com on December 15, 2026. Prices and lead times change, so confirm before you order."
+}

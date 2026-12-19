@@ -1,0 +1,129 @@
+{
+  "slug": "custom-basketball-uniform-cost",
+  "title": "How Much Do Custom Basketball Uniforms Cost Per Player?",
+  "metaTitle": "How Much Do Custom Basketball Uniforms Cost Per Player?",
+  "metaDescription": "How much custom basketball uniforms cost per player: the price of a jersey, a reversible and a full uniform at team sizes from 1 to 250.",
+  "keywords": "custom basketball uniforms cost, basketball uniform price per player, how much are custom basketball jerseys, basketball jersey cost team",
+  "updated": "2026-12-16",
+  "summary": "The cost per player for a jersey, a reversible and a full uniform, by team size.",
+  "answer": [
+    "Custom basketball uniforms cost about $85 per player for a jersey and shorts at team size, and about $47 for a jersey alone. Those are Wooter's listed prices at 10 to 25 pieces. {{priceSentence}} Names, numbers, logos and design are included. The price falls as the order grows.",
+    "Three things move the price: what is in the uniform, how many you order and how the design is applied. A sublimated uniform costs the same in one color or six. Rush delivery costs extra."
+  ],
+  "cta": {
+    "label": "See the basketball uniform package",
+    "href": "/packages/basketball-uniform"
+  },
+  "companies": [],
+  "sections": [
+    {
+      "heading": "Price per player by team size",
+      "paragraphs": [],
+      "table": {
+        "head": [
+          "Quantity",
+          "Jersey",
+          "Reversible jersey",
+          "Jersey and shorts"
+        ],
+        "rows": [
+          [
+            "1 to 9",
+            "$67.49",
+            "$84.99",
+            "$89.98"
+          ],
+          [
+            "10 to 25",
+            "$47.49",
+            "$59.99",
+            "$85.48"
+          ],
+          [
+            "26 to 50",
+            "$43.74",
+            "$56.24",
+            "$78.73"
+          ],
+          [
+            "51 to 100",
+            "$41.24",
+            "$49.99",
+            "$74.23"
+          ],
+          [
+            "101 to 250",
+            "$37.49",
+            "$47.49",
+            "$67.48"
+          ]
+        ],
+        "note": "Wooter prices from wooter.com on December 16, 2026. The product page shows the current price for every quantity."
+      }
+    },
+    {
+      "heading": "What else to budget",
+      "paragraphs": [],
+      "items": [
+        "A second jersey for away games, or a reversible to avoid it.",
+        "Shooting shirts or warmups.",
+        "Rush delivery, if you order late.",
+        "A few spare jerseys in common sizes."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "How much do custom basketball uniforms cost per player?",
+      "answer": "At Wooter, $85.48 for a jersey and shorts and $47.49 for a jersey alone at 10 to 25 pieces. Larger orders cost less per player."
+    },
+    {
+      "question": "What does a team of 12 pay?",
+      "answer": "$1,025.76 for 12 full uniforms or $569.88 for 12 jerseys, at the listed prices."
+    },
+    {
+      "question": "Are names and numbers extra?",
+      "answer": "No. They are part of the print."
+    },
+    {
+      "question": "Is a reversible cheaper than two jerseys?",
+      "answer": "Yes. At 10 to 25 a reversible is $59.99 and two jerseys are $94.98."
+    },
+    {
+      "question": "How long does an order take?",
+      "answer": "3 to 4 weeks after you approve the design, three on average. Wooter's paid rush takes 1 to 2 weeks."
+    }
+  ],
+  "links": [
+    {
+      "label": "Basketball uniform packages",
+      "href": "/guides/basketball-uniform-packages"
+    },
+    {
+      "label": "Bulk discounts on custom jerseys",
+      "href": "/guides/bulk-custom-jerseys"
+    },
+    {
+      "label": "Reversible basketball jerseys",
+      "href": "/guides/reversible-basketball-jerseys"
+    },
+    {
+      "label": "Cheap custom jerseys",
+      "href": "/guides/cheap-custom-jerseys"
+    },
+    {
+      "label": "Get a free design",
+      "href": "/design-request/products"
+    }
+  ],
+  "related": [],
+  "price": {
+    "label": "A basketball uniform package",
+    "path": "/packages/basketball-uniform",
+    "t1": "89.98",
+    "t10": "85.48",
+    "t51": "74.23",
+    "checked": "December 16, 2026"
+  },
+  "sources": "Wooter publishes this guide. {{priceSource}} Wooter product details and lead times are from wooter.com on December 16, 2026. Prices and lead times change, so confirm before you order."
+}
